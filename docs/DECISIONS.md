@@ -3448,3 +3448,9 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Date:** 2026-11-28. **Decided by:** assistant. Ticket 30's design ruling puts the detached host's owner-only local connection in `internal/core/localipc`. On Windows it creates protected named pipes, checks the connecting client by impersonation and repairs its run directory's DACL through `NtCreateFile`. On Linux and macOS it reads peer credentials. All of these need `golang.org/x/sys`.
 - **Decision:** the import step of `tools/check` admits `golang.org/x/sys` in exactly `internal/core/localipc` and its own tests, as well as the importers D151 and D168 list. `internal/core/host` and `cmd` stay without it. Every other importer and boundary is unchanged, and no module is added (D29).
 - **Amends:** D151 and D168.
+
+### D191. Public files cite private records as plain text
+
+- **Date:** 2026-12-06. **Decided by:** adopted. Public files carried 526 Markdown links into the private records (`docs/DECISIONS.md`, `docs/CURRENT-RULES.md` and the evidence folders, D145). On GitHub they were dead, and their anchors showed private decision headings.
+- **Decision:** public files cite a decision entry by its plain number, for example D145, and private evidence by its name in code (`c3-evidence/ticket-13-evidence.md`), never as a link. The 526 links in 71 files on 964ee80 were converted in one Markdown-only change: each decision link became its text or plain number, a link to a whole private file names that file in code, and each evidence link became its text with the evidence name at its first mention in a file.
+- **Amends:** D145.

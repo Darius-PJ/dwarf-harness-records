@@ -1,6 +1,6 @@
 # Current rules
 
-This file is a digest of the rules in force in the decision log, entries D1–D190 and B1–B36. Agents read it instead of the log and open an entry only for its reasoning or history (D161). The log wins wherever the two differ. Update this file in the same commit as each new entry.
+This file is a digest of the rules in force in the decision log, entries D1–D191 and B1–B36. Agents read it instead of the log and open an entry only for its reasoning or history (D161). The log wins wherever the two differ. Update this file in the same commit as each new entry.
 
 ## How the build works
 - Build Core first; Undercurrent foundations use synthetic data and frozen consumed contracts, and pass their field gates before affecting agents. (D14, D19, D20)
@@ -28,7 +28,7 @@ This file is a digest of the rules in force in the decision log, entries D1–D1
 - State step status only on ROADMAPS' board and its own roadmap Status line, updated together; contract versions/status only in CONTRACTS' table. Other documents point there. (D116 item 4)
 - Keep one plain-sentence notes file per ticket, receipts only when cited, and raw evidence references by path/SHA-256. A ticket's exceptions, rulings and answers stay in its notes, ruling and evidence. (D116, D160 item 4, D161)
 - Write an entry only when a standing rule, scope or owner gate changes: short, with originator and what it amends, no quotes, evidence paragraphs, line citations or pointers into earlier entries; change this file in the same commit (D161). Build decisions may revise marked proposals/inferences, not owner reservations. Use package-scoped Conventional Commits and LF text. (D31, B1, D161)
-- Keep decisions, evidence and agent instructions/roles in private records, absent from public history. Only decisions/evidence may quote the owner, and new entries do not; public text/messages omit personal paths, machine/settings/program descriptions and use the published identity. (D135, D136, D145)
+- Keep decisions, evidence and agent instructions/roles in private records, absent from public history; public files cite them as plain text (decision numbers, evidence names), never as links. Only decisions/evidence may quote the owner, and new entries do not; public text/messages omit personal paths, machine/settings/program descriptions and use the published identity. (D135, D136, D145, D191)
 - The PM removes redundancy and decides reversible matters outside reservations; record changed repository rules as assistant decisions and report procedure changes. Start frontier tickets without routine approval. (D121, D152 item 4, D160 item 3)
 - At one provider's 0.95 usage window move build roles to the other and report it; both at 0.95 means stop at the next slice boundary. While Fable is held and Codex is used up, fresh Claude Opus stand-ins review and rule, and Fable audits after its reset. Ask optional owner questions once and continue independent work. (D152 item 4, D177)
 - One PM session runs up to three tickets; write its handoff once per session. A watcher wakes the PM after fifteen inactive minutes with pending work. Designers get LSP; coders test unless measurement holds the machine. Report each ticket's timing briefly, without per-ticket pace analysis; in-depth analysis comes in the owner's periodic audits. (D160 items 4, 6, 9, 10, D162)
