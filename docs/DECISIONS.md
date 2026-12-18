@@ -3525,3 +3525,9 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Date:** 2026-12-18. **Decided by:** adopted. Ticket 152's ruling left the initial `validation_capacity.mid_turn_checks` values to the owner (its OG1); the project manager recommended values from the ruling and probe PR3, and the owner accepted them until more testing and data come in.
 - **Decision:** the first workspace sets, with `startup set`, `max_runs_per_turn` 3, `total_ms` 900000 and `stop_grace_ms` 30000, with per-job `output_bytes` 16 MiB and `materialized_bytes` 1 GiB, above the repository's checkout size. These are colony settings, not product defaults: without them the checks tool still refuses `checks_disabled`. They are provisional, and the owner revisits them once use gives data.
 - **Amends:** none; settles the ticket-152 ruling's owner gate OG1.
+
+### D202. Ticket 156 joins Release 1: the host's checks and Git run without console windows
+
+- **Date:** 2026-12-18. **Decided by:** adopted. During ticket 155's end-to-end proof and the tests that start a host, console windows kept opening for the Go toolchain the host starts. The project manager traced them to the host's detached start: a console program started by a process with no console gets a new, visible window, so in real use every landing check, mid-turn check and Git call of the host opens one. The fix meets none of D186's intake conditions. He proposed a small Release 1 ticket, and the owner chose it, so that the windows are fixed through the ticket workflow.
+- **Decision:** ticket 156, a task with no blockers, joins Release 1 as an owner-decided exception to D186's intake rule; its design chooses the mechanism and which of `gitprocess`, `winexec` and `localipc` change. Cross-link comments go on the tickets it builds on; no ticket's blockers or criteria change.
+- **Amends:** nothing; D186's intake rule stands for later tickets.
