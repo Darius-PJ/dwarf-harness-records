@@ -3513,3 +3513,15 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Date:** 2026-12-15. **Decided by:** adopted. Hosted Windows race times swing widely between runs of the same code. Check 225, `main` plus three one-line fixes, timed out `agents[rest]`, and checks 225 to 230 put `agents[rest]`, `workspace` and `agents[checks]` over D127's line on the one four-core Windows runner, while Linux and macOS passed every run. The project manager proposed sharding the Windows job across two hosted runners, and the owner chose it.
 - **Decision:** the Windows job in `.github/workflows/check.yml` runs as two matrix jobs on separate hosted runners. One runs only `internal/core/agents`'s two halves (D198) in the tests and race steps; the other runs every other step and every other package. `tools/check` selects them with a shard option whose default runs everything, so local runs and the Linux and macOS jobs are unchanged. Every step and every test runs in exactly one Windows job, and `Check result` still requires every job. The owner's approval is the sign-off for this change to `.github/workflows/check.yml`.
 - **Amends:** D198 (where its halves run on Windows).
+
+### D200. Ticket 155 joins Release 1: a task's context gets the scratch its agent's file tools need
+
+- **Date:** 2026-12-18. **Decided by:** adopted. Preparing Release 1's exit test, the project manager found that nothing the built program runs creates a context's dedicated scratch, so on a colony set up from the terminal every agent file-tool call is refused and nothing can be landed. He proposed one fix ticket under D186's intake rule, since it blocks the exit test, and the owner approved publishing it as proposed, with no blocker added to ticket 34.
+- **Decision:** ticket 155, a task with no blockers, joins Release 1; its design chooses when and where the scratch is created. Ticket 20's Limits sentence on the first real landing is corrected when 155 closes. Tickets 20, 151 and 152 get cross-link comments; no ticket's blockers or criteria change.
+- **Amends:** nothing; applies D186's intake rule.
+
+### D201. The first workspace's mid-turn check bounds
+
+- **Date:** 2026-12-18. **Decided by:** adopted. Ticket 152's ruling left the initial `validation_capacity.mid_turn_checks` values to the owner (its OG1); the project manager recommended values from the ruling and probe PR3, and the owner accepted them until more testing and data come in.
+- **Decision:** the first workspace sets, with `startup set`, `max_runs_per_turn` 3, `total_ms` 900000 and `stop_grace_ms` 30000, with per-job `output_bytes` 16 MiB and `materialized_bytes` 1 GiB, above the repository's checkout size. These are colony settings, not product defaults: without them the checks tool still refuses `checks_disabled`. They are provisional, and the owner revisits them once use gives data.
+- **Amends:** none; settles the ticket-152 ruling's owner gate OG1.
