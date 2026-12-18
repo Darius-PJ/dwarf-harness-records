@@ -1,0 +1,4008 @@
+{
+ "ticket": "151",
+ "generated": "2026-12-18T12:59:37-05:00",
+ "note": "Ticket 151 evidence: the four slice evidence folders, the owner's saved logs of landing check 249 and the session files cited by the evidence file; none is copied into the records.",
+ "files": [
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\commands.jsonl",
+   "bytes": 11935,
+   "sha256": "3c9ecc61e3da9b198d1d1e03ee79862d6d2748749258f29b198102295942e8da"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-boundaries.log",
+   "bytes": 840,
+   "sha256": "d092c5bb58e2be2e960a1bb60631899632bc7f1b71cde8a2096ae6ebb9e71a50"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-host-inspection.log",
+   "bytes": 189,
+   "sha256": "284dee214a6663c8856da062dbdbb462c6d233cb1b5dd78b745422dcbfde37d9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-integrated-2.log",
+   "bytes": 3360,
+   "sha256": "69c36d8972dff051a2b1c74e719e5a969fb28d73e1195c9c479f770c3169629d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-integrated.log",
+   "bytes": 3677,
+   "sha256": "41c3a465f7a375eb7dd178d5cd4a4ccc119859466cb0c2fa6595276eec3d9689"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-timeline-2.log",
+   "bytes": 403,
+   "sha256": "0e537afe6068099fbbfa08bbc7659f8d1edbf5cafcf83f83519384c3bb56509a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-timeline.log",
+   "bytes": 762,
+   "sha256": "91a08c88ad5369a1fe67449b106ee12ef4519a632b7d49d64663e465ee230c57"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-wire-terminal-2.log",
+   "bytes": 135,
+   "sha256": "1afed34a83bf27d04038f265e2a4d1eceb3b991dfb3e1df014fa2507e0922d9c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\debug-wire-terminal.log",
+   "bytes": 252,
+   "sha256": "5cc4a74643c31d7a8fb63c5a676a0805e65ab7012626f883af17eb4a686c7daf"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\dwarf-harness.exe",
+   "bytes": 24834560,
+   "sha256": "8d1320e5a6e6c70775f173ebd9ef3df53522957ff04192df84e821051c480b69"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\final-evidence.log",
+   "bytes": 7350,
+   "sha256": "a99e5a9a684225422032eae05c0d7ee5f0ddccd868bf4332ff86b4de5c11edde"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\final-facts.json",
+   "bytes": 27051,
+   "sha256": "5ed924022ddd88f6bc0c5aaf9ee5ccae0bf54dd4b59430f8f90a15c9aa301f01"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\format-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\imports.log",
+   "bytes": 4915,
+   "sha256": "56c6ba67119ed1de266f247f10f536fcac42a9d2074622c9ed3abd7363c0e327"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-dwarf-harness-final.log",
+   "bytes": 16085,
+   "sha256": "348f49216d8726ecfade8f506363a02089955adfdda3f421508548f02e8242f1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-host-final.log",
+   "bytes": 1681,
+   "sha256": "943a679abded492221f225e98af8be3b39ac59151c4679d18f9a3c678637f775"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-host.log",
+   "bytes": 3034,
+   "sha256": "1b65abb7b4ed22c229f1fd69f39e0e660faaa8e32a552e9b255c41e7dd6080f2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-inspection.log",
+   "bytes": 2721,
+   "sha256": "bc2d29156012f587464ca61fed4ebfdc08c922d47ac066814a96a6c130042bcd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-launcher.log",
+   "bytes": 8950,
+   "sha256": "3c8ba0ea7e4c077852ff7c7cb4d881dd4569c8d80969bb17d4a6bbff13783389"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-launcherclient-final.log",
+   "bytes": 1415,
+   "sha256": "7f0c5806c8e1e1ec42bbc261b91df40bb131f1549f46042a3ff5ba2b409065cf"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\plain-terminal-final.log",
+   "bytes": 19505,
+   "sha256": "9615b2648ebd6b3dda31673093bdb815aba786fa73e8c4f89c354e6c90218a55"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\race.log",
+   "bytes": 4403,
+   "sha256": "9ce111149fafabbfde4405e3aa17dbfaf99270478751aa8324def88af74c97bd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-build.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final.log",
+   "bytes": 5199,
+   "sha256": "7e26a412cf7bcaed8a28b67e79a3329698d902452949351f5e4b5855d18e9f4e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-setup-only.log",
+   "bytes": 754,
+   "sha256": "b1c06a44673950ac566307cafc55a8485b2cf342a958e381d9b1fe2c8caf8e21"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke.log",
+   "bytes": 1276,
+   "sha256": "319104e89e5107dbb295b1d4a62a2aa11dbd387fe27cc343d14ba7bac8f13abb"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\staticcheck-build.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\staticcheck.exe",
+   "bytes": 17340928,
+   "sha256": "1b69624c604856978b4a06e554b7dac1668799f6348633b1ae210d9c1e9eb6ca"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\cmd_dwarf-harness.imports.txt",
+   "bytes": 788,
+   "sha256": "021ee9142c98a23b90a310f229894dd3fe01764b3b1e78c65226bc8c387a3f65"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\cmd_dwarf-harness.testimports.txt",
+   "bytes": 773,
+   "sha256": "1c050808dd65b2a4bef0baeb4a3d3f07293e133861f2780689152bc000f5fabe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\contract_launcher.imports.txt",
+   "bytes": 100,
+   "sha256": "0b98b8330e68a8cd3de941868ce59a282dbc1ab5570ec458e07a8dac91b92ca1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\contract_launcher.testimports.txt",
+   "bytes": 74,
+   "sha256": "e0ffa96fdaca69a02bf66d21413ef063979e448789502d8f9a9ab09edce29139"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\contract_ledger.imports.txt",
+   "bytes": 187,
+   "sha256": "7f68d1330e4187eedee99330b942789106971ea18f4a3595e3e90d8007162c62"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\contract_ledger.testimports.txt",
+   "bytes": 169,
+   "sha256": "8a195f882c5eec9cad4598822be1a806107f7ffea50207be145ec0c5bb0bd7a6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_host.imports.txt",
+   "bytes": 744,
+   "sha256": "a87c0bd1f005212fcb5c13985f83d7801a4432bb34265fdd8457ad2994d58795"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_host.testimports.txt",
+   "bytes": 622,
+   "sha256": "2ed153d11d79d531826743feb8b1ae36c7489404074db2f073f8dc2dee527d74"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_launcherclient.imports.txt",
+   "bytes": 199,
+   "sha256": "6d7ee19ba97f833887390625fd51065663ca551a73c64456a07b4f8978820acc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_launcherclient.testimports.txt",
+   "bytes": 203,
+   "sha256": "b95186f630c3efada56309cde31b79c19e8f2ed5c1115fcdaba96a1413ed2833"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_ledgerstore.imports.txt",
+   "bytes": 303,
+   "sha256": "54b10c4a124c13c8ca19a3633f16963dfb75e8e7245fd8499c8399b2f070f335"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_ledgerstore.testimports.txt",
+   "bytes": 448,
+   "sha256": "bc4933f8817f511521a69f73106794188cdf12600f52a9f4e8ef1984b631dc4f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_terminal.imports.txt",
+   "bytes": 285,
+   "sha256": "a99c92b326501ccbc36d610a448fea202d44959d684806612d59f1bc0ea794a8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\base-imports\\internal_core_terminal.testimports.txt",
+   "bytes": 173,
+   "sha256": "59ce645c71a50228855451005fec9c94219e87e2af630ff0349fcbf1a91ee0a7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\commands.jsonl",
+   "bytes": 3893,
+   "sha256": "d24bc9f9a5d46ce86c231deb1bdd58f54bcb82d06325d917ae23f162c8177820"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\final-facts.json",
+   "bytes": 7041,
+   "sha256": "d16450d0d0c913d004a7ed395d34b3a63afae1118537bd61af37422513a80d44"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\focused.log",
+   "bytes": 1570,
+   "sha256": "3f97c261c69d29276c363555c098619d24ff0276406538acfb879e87fd7825e5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\imports.log",
+   "bytes": 2029,
+   "sha256": "6aabbbe4e648b2a1a263dc7b852a84c58efe677ad4a37562e1f39be23e1ab18e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\plain-host.log",
+   "bytes": 1681,
+   "sha256": "3909a3339009c08c4e282e09ef88a9a82fdf844f5434ed9234f974899e787164"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\plain-inspection.log",
+   "bytes": 3167,
+   "sha256": "a5272319497a0b5ec5d74de3fd1bca8da2de3ae8a9208bdb3ffb2a7d11270a0a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\plain-terminal.log",
+   "bytes": 19505,
+   "sha256": "9c646f3b1c62aca01cde2adabee06254c191d33cf6335442c71249fbf3c8203a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\race.log",
+   "bytes": 4848,
+   "sha256": "3fa884254cc3c90835266751eadafcfce41c61487758f164025bf0fb3db495fd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\fixup-1\\vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke\\colony-create.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke\\colony-create.review.json",
+   "bytes": 638,
+   "sha256": "4146a97b6278b55b8775aa65a59d24d6d2478b7012fa506fd9c1b109a32795aa"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke\\commands.json",
+   "bytes": 1934,
+   "sha256": "485d0e31ff965d01bd5a759a646885b7fd8ddb4cff7b1f2930b68f6029d34c47"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke\\transcript.txt",
+   "bytes": 2217,
+   "sha256": "2938c262622db35f1b329436b8471e60194dc0e4c1cec46e3a206cf345d19a8e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke\\workspace-register-attempt.txt",
+   "bytes": 1727,
+   "sha256": "736f34d4ddc66d64d9a8925cfd4c06e91ebb43566b4fdcc3954221f17b51f980"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke\\workspace-register.json",
+   "bytes": 113,
+   "sha256": "0fb105d9abbbb609798ec7941a0d0289fb7a973fc3b7876d4197a1be99e4b2b9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\agent-create.json",
+   "bytes": 177,
+   "sha256": "2eea2af7f0e4cff87d7a80022e7e821aac5a43b408a45c1d68e0b6a8f15244e3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\agent-create.review.json",
+   "bytes": 2083,
+   "sha256": "28495f3a5b997d9259e070c001802e38a4fe64abb81f7e3de1b6fe0b03bc2d5d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\colony-create.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\colony-create.review.json",
+   "bytes": 644,
+   "sha256": "600f2cc40ed93286ebe2ac497c38b6a8d4dddc1f669b59f1ceca39514d5a3e77"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\commands.json",
+   "bytes": 4697,
+   "sha256": "09452f5ac611cd85fe2c0b418183d62ad1efd966dc72ce8d447639dd19897380"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\instructions.md",
+   "bytes": 48,
+   "sha256": "51b768516fc290261bbd65308168bf69caaf1523b60b12256e942d50baf2d721"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\transcript.txt",
+   "bytes": 10004,
+   "sha256": "a50c635a153cb9875649a5cb5173f42ae6bebb0025d7e8ab70a70493aa379a2d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\workspace-register.json",
+   "bytes": 119,
+   "sha256": "bc540516469620747afa7b3a219038de30129418d670623bb66e91c9847a5c59"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-final\\workspace-register.review.json",
+   "bytes": 2719,
+   "sha256": "4321a2a54cd8efb2cf7b908b5a0233f1f58c9584b051a45bdf71374b500212c6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-setup-only\\colony-create.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-setup-only\\colony-create.review.json",
+   "bytes": 649,
+   "sha256": "d197fb4ce97e76d3a9d0a8f9db4a5e088139b24d03decea3b78d0afccaeb4843"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-setup-only\\commands.json",
+   "bytes": 1288,
+   "sha256": "fd20021f03ef81cf6e7d427ec121725ec1289deafdb334e7b3b2995db4e5cbe5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s1-evidence\\smoke-setup-only\\transcript.txt",
+   "bytes": 1896,
+   "sha256": "7bff67029ffb7e5da37511739a6c6f2239eb81db6cdec12542194f13f7482eaf"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\agents-first-final.log",
+   "bytes": 13950,
+   "sha256": "d5620ce407ad82564048c8997cf70415aa80b9ccb38dd161f4197c13c252d88f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\agents-first.log",
+   "bytes": 13836,
+   "sha256": "124bf033157f656c73777ddee79a39c89d4e4161d6831ad0e3ac5f1511a1ea56"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\agents-rest-final.log",
+   "bytes": 535039,
+   "sha256": "40dabfdfd44ce0f7c603a37ce90b6bb2259667f716786a39d0508b7494fea377"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\build-binary-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\build-binary.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\build-helper.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\build-staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\commands.json",
+   "bytes": 22840,
+   "sha256": "7ba78694fcb3820a09cc5da3987e28d8cdff898bf017d25aad4559dc3ee11f32"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\commands.jsonl",
+   "bytes": 20591,
+   "sha256": "9d64efe8397139cb8addee078c65931a940a2eccda91cf3d5c2223d7c6f57005"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\compile-s2.log",
+   "bytes": 608,
+   "sha256": "14c8365d662af5a02781b16e6e0ac8cc74f32ccdd9dc0803db23a702d9bf7a9e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\dwarf-harness.exe",
+   "bytes": 24970240,
+   "sha256": "be4e966561ac7f4350c9b045c164d871ffd79908a07dfda321bc4981dc3c186a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\files.json",
+   "bytes": 1481,
+   "sha256": "1fdd225948029b3e8528d9b122be9d10ba8dab74538089387c24eaf5c10222d4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\final-hashes.json",
+   "bytes": 4292,
+   "sha256": "cc75da0a971ded7c5f70ec92490716eda19e35553c53f8bf7f371bd12ee4da8d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-agents-plain.log",
+   "bytes": 68,
+   "sha256": "90c7824b98598852879f571460585ba2efbec4d4a9dbb85fb989b3e416ff9ae6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-agents-race.log",
+   "bytes": 68,
+   "sha256": "0009dde1165e1ef5c4fcec0d9f85243b9584cf3167ec9e1c0085c94524636965"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-commands.jsonl",
+   "bytes": 3563,
+   "sha256": "3ef0d9dd38b61b0b1ebae5cdacd8810e1f2daf4b84bfe3588f380e36aa09bf7e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-focused.log",
+   "bytes": 4337,
+   "sha256": "783b0ad892e8906ca30d7919703361e14c0b9c5d034274a9004a88fa73ae9b4a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-format-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-inspection-race.log",
+   "bytes": 72,
+   "sha256": "8a24cb595217bd6d646c8a6b69f9a8ff3509c6eac73fa4b6307b79a263b17e93"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-plain.log",
+   "bytes": 216,
+   "sha256": "c0ac14ffef992061f8d37f57f041a6f1e7e466f640693dca3491b0cdd9516a33"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\fix1-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-final-inspection-complete.log",
+   "bytes": 967,
+   "sha256": "0b01926ace434c9cc5f06351f60408219c2858c7121165539dbf654403f3a2c6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-final-inspection-fixed.log",
+   "bytes": 1184,
+   "sha256": "1620508d822661fc38dabd1f22ab73a881ab5cc4a62192cc230d24ca3efad6ba"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-final-inspection-passed.log",
+   "bytes": 1099,
+   "sha256": "a85ba598f355c79d5f15c1f0d2ac118fd891b15a3ae7eb8a4cd5e8ed2188ebbf"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-final-inspection.log",
+   "bytes": 320,
+   "sha256": "fd878cdb0f9df73b08658f1d8ceab23ab76b8b76b751049fb4b3e297ecc36fd7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-final-refusals.log",
+   "bytes": 604,
+   "sha256": "6773854d92c51ffe9fba2acae2578f4380bbc3b5e9d47c453243f3d2f97bd99d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-host.log",
+   "bytes": 589,
+   "sha256": "5cf50a696862c98edc721b71549250dafded407e8aa941c894a45f9a651c80a7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-integration.log",
+   "bytes": 3458,
+   "sha256": "e86d2070a8e0559c5f77e7829c96376e279a276c3f3c7203f8cd062c064b03a6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-output.log",
+   "bytes": 3575,
+   "sha256": "384e04a2aeb6b61b0b47725afadb5f53a5dd596deb1ac9d666be8dd4ca1e074f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-owner.log",
+   "bytes": 1176,
+   "sha256": "03661dcc75725e45ca65da51955fbe4767d685954949ea7ae6970cadf31c8d8c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\focused-pager-setup.log",
+   "bytes": 139,
+   "sha256": "f2e4753494c58d33e7c8ffc2430da9a9b8f038e6695d39b7bdd6a025fef20986"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\format-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\go-analyzer.exe",
+   "bytes": 8606720,
+   "sha256": "6250c5679ee589b3c84bbcf28aa421f675799de599503bdd2cde891b2876a668"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\gofmt-list-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\import-audit-final.log",
+   "bytes": 3759,
+   "sha256": "06d100ebaba2d70afa901367f4046a38b53f191e42a842e1b33e9b8da7c8d77e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\import-audit.json",
+   "bytes": 3759,
+   "sha256": "06d100ebaba2d70afa901367f4046a38b53f191e42a842e1b33e9b8da7c8d77e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\import-current.json",
+   "bytes": 79337,
+   "sha256": "73b534d8e91b947667e31be0ea648ce053e40dac791bf8e2ac1f9c3f7221183c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\native-environment.json",
+   "bytes": 466,
+   "sha256": "ed72082b3ba4791144c058ccb40ffb41617af82bd2bdde49a97b6a0cccb39c32"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-commands.json",
+   "bytes": 1595,
+   "sha256": "96b31a1991a356dc596aee8d514c3c220be4f462465907c1cf0ebdcba14dbdb6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-hashes.json",
+   "bytes": 300,
+   "sha256": "fb56781eff5b5b2aadc3fb74cf2d540859ea89bd41c3572fac047f7b7bde834e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-plain.log",
+   "bytes": 2515,
+   "sha256": "2a7639e2c74ea91c055571fe8987733af2729ae8444a821d00840b1fdf327c38"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\other-colony-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\plain-final-consumers.log",
+   "bytes": 44524,
+   "sha256": "22b13352ca3e716dd9fbb342468d9286bc98abd67af6bdd63d3db52d1e0d275b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\plain-final-readers.log",
+   "bytes": 26733,
+   "sha256": "6faf6b7a514d5dd32fce5e075af98a50a8c61b216c5f1368ad552db983ac546a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\plain-small.log",
+   "bytes": 66826,
+   "sha256": "8de30f1b869c89e1ef389acce8d69fbd6636af3a90fb0820f6bac58b93bf9a7b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\race-agents-final.log",
+   "bytes": 4005,
+   "sha256": "8f6f2f5020e25af3e613c38dd35447bec63b2576212aaf83e67e3b1067bd60af"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\race-readers-final.log",
+   "bytes": 6116,
+   "sha256": "b01421a074c44a824f8a8c1a1ca42b4d1b9f0099afec22a0e5fac01c407193be"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\report.json",
+   "bytes": 62547,
+   "sha256": "e71d567dff1c4746e2cb3c5e8981b3ead5a3cce2b8181362c189ea6e7e0ba9e8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke-binary-final-isolated.log",
+   "bytes": 624,
+   "sha256": "eea8148cfff8f5e1de166f858fd0d946e966cbcc0ed6d432a617c566e6c4ffd2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke-binary-final.log",
+   "bytes": 1000,
+   "sha256": "b4df6d70b52cc121c6151fcef5b3e5f7d93432002b81adbd633f7fa1f6e9f521"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke-binary.log",
+   "bytes": 624,
+   "sha256": "073cd6c48283ccc3f4cbd0610ba2971493ea0f8bddda64e6e7016dadee6cf3fc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke-result.json",
+   "bytes": 645,
+   "sha256": "84afdfd1dab858385e2afe89d7436b22bb8b890c66335c3dafb442e12aa4869b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\staticcheck-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\staticcheck.exe",
+   "bytes": 17340928,
+   "sha256": "1b69624c604856978b4a06e554b7dac1668799f6348633b1ae210d9c1e9eb6ca"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\tidy-diff-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\timing.json",
+   "bytes": 6372,
+   "sha256": "56c82fd19817ca1f0d40f63fa3b9db9a20c6029a79f58f4eea323c77c73179cc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\vet-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\cmd_dwarf-harness.imports.txt",
+   "bytes": 788,
+   "sha256": "021ee9142c98a23b90a310f229894dd3fe01764b3b1e78c65226bc8c387a3f65"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\cmd_dwarf-harness.testimports.txt",
+   "bytes": 773,
+   "sha256": "1c050808dd65b2a4bef0baeb4a3d3f07293e133861f2780689152bc000f5fabe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\contract_launcher.imports.txt",
+   "bytes": 100,
+   "sha256": "0b98b8330e68a8cd3de941868ce59a282dbc1ab5570ec458e07a8dac91b92ca1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\contract_launcher.testimports.txt",
+   "bytes": 74,
+   "sha256": "e0ffa96fdaca69a02bf66d21413ef063979e448789502d8f9a9ab09edce29139"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_agents.imports.txt",
+   "bytes": 899,
+   "sha256": "f06291252c9af4ec8cdc416cb8f3965c288417b50e2f3179e63ef6f857b40cf2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_agents.testimports.txt",
+   "bytes": 971,
+   "sha256": "5f55f521b713c0936418821ae60c63f72ad5ceba5c54722c73307c99116b0f56"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_host.imports.txt",
+   "bytes": 804,
+   "sha256": "1136110d253c916fb9f12349cf9c2c2fc57c3b0877e3f7cf6d3eef8bd2df1781"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_host.testimports.txt",
+   "bytes": 760,
+   "sha256": "9bb0519f611e333cdbfcc2422d47e00c38c3915ed93f306958919f7d86bd8a3c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_inspection.imports.txt",
+   "bytes": 151,
+   "sha256": "9e71528c0f70b2ac5b97e111d3f642084a2be871ca081d895b445e61a28d5e67"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_inspection.testimports.txt",
+   "bytes": 200,
+   "sha256": "ffb5223c07a53395937833469bdd86c24f58546b1e6ea14adad593d6372d95e9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_launcherclient.imports.txt",
+   "bytes": 199,
+   "sha256": "6d7ee19ba97f833887390625fd51065663ca551a73c64456a07b4f8978820acc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_launcherclient.testimports.txt",
+   "bytes": 203,
+   "sha256": "b95186f630c3efada56309cde31b79c19e8f2ed5c1115fcdaba96a1413ed2833"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_setup.imports.txt",
+   "bytes": 689,
+   "sha256": "56e51753869a2cd6b2c15c13a17b4f188cfa848bcede25bfc662470744e245c6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_setup.testimports.txt",
+   "bytes": 463,
+   "sha256": "0afebac1519e03f31653732ccb356c626d178d8b77cd1106d5349dd4989a4f13"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_terminal.imports.txt",
+   "bytes": 343,
+   "sha256": "3567df60b4b006a0500d546c0dda6ff3ccaf66d1e820cac418185942a1fd370b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_terminal.testimports.txt",
+   "bytes": 178,
+   "sha256": "bf07af9c35addaf4a6382e03f3e60c8d05125c97ec002f0f7b6fb4d036338cac"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_validation.imports.txt",
+   "bytes": 481,
+   "sha256": "f43fa0f07c1daa1e39d50f61412222a3c11623685266e5eb66b57134cc7998b5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\base-imports\\internal_core_validation.testimports.txt",
+   "bytes": 425,
+   "sha256": "09eb6d74e58f572ff1162f9d54005346cc4ad2d32b7490470768a852ce399823"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\go.mod",
+   "bytes": 35,
+   "sha256": "f118cdedb5d63637ba8a36696723fbdf17be574fc60edf26572cd16db669d957"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\smoke.go",
+   "bytes": 45,
+   "sha256": "e0396cad543d4f6a251f5dba03d560ef82ed3b2333d5f876b6206961913513ee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\COMMIT_EDITMSG",
+   "bytes": 8,
+   "sha256": "e80b71cd14d3cbd65f4173abcbfcf01a545dbca32a72d575108b553a648cc96f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\HEAD",
+   "bytes": 21,
+   "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\config",
+   "bytes": 130,
+   "sha256": "05becdb83bb897f6103c8d91439e2e9092144edf5b3955a746fce4975c12bfdc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\description",
+   "bytes": 73,
+   "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\index",
+   "bytes": 209,
+   "sha256": "bdc7ad1445573c6d1d722aa9fbfae796b611746855505ec18f93f984ef1fc695"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\applypatch-msg.sample",
+   "bytes": 478,
+   "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\commit-msg.sample",
+   "bytes": 1972,
+   "sha256": "efc1401b0e99d1ff51494d154d98b46c1e99059bcd8bf9f73cecde19fd3eb23b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\fsmonitor-watchman.sample",
+   "bytes": 4611,
+   "sha256": "9159720099ad5595b8e66645cbfd47763c1e920f46e0b50ae75e642bbec57ef0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\post-update.sample",
+   "bytes": 189,
+   "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\pre-applypatch.sample",
+   "bytes": 424,
+   "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\pre-commit.sample",
+   "bytes": 1649,
+   "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\pre-merge-commit.sample",
+   "bytes": 416,
+   "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\pre-push.sample",
+   "bytes": 1374,
+   "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\pre-rebase.sample",
+   "bytes": 4898,
+   "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\pre-receive.sample",
+   "bytes": 544,
+   "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\prepare-commit-msg.sample",
+   "bytes": 1492,
+   "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\push-to-checkout.sample",
+   "bytes": 2783,
+   "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\sendemail-validate.sample",
+   "bytes": 2308,
+   "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\hooks\\update.sample",
+   "bytes": 3650,
+   "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\info\\exclude",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\logs\\HEAD",
+   "bytes": 155,
+   "sha256": "20242952fc7ecf080cc88898011524e0e4dbdc8e646352adfa08306b0e8cb773"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\logs\\refs\\heads\\main",
+   "bytes": 155,
+   "sha256": "20242952fc7ecf080cc88898011524e0e4dbdc8e646352adfa08306b0e8cb773"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\objects\\03\\f9cdcdde9e390e7c8d743c84239d5d4ae50d9a",
+   "bytes": 126,
+   "sha256": "5447f3dbea80870cde632e6affa4bb9245015cf7f3494d46c5b7710fe3bc0e82"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\objects\\3d\\9d11e13a3768d0440a981325bff2d91f78f016",
+   "bytes": 51,
+   "sha256": "eb6b2c0e969459fa96cc3dc236d30108bb7d2884ab658359a90ea2cb11fee443"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\objects\\4a\\5fe926e3591f90443aa9b6b63e678b1f3fbc1c",
+   "bytes": 61,
+   "sha256": "1da4b596cd08e1b35190244d41a159eea1b06f9e2d7292f96fcfdffd7ba6b019"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\objects\\bd\\80b812463df36f4d854ee9d1fb94e69d720ed9",
+   "bytes": 83,
+   "sha256": "cb192dc07195978400a301f501a099e84c161d33c0a1bb008d9d06a3d3905002"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\main-checked-out\\.git\\refs\\heads\\main",
+   "bytes": 41,
+   "sha256": "b0f711e7582662ca0b5aa674a6bf8826b5348c86bc4a7b02ad2135ce8cd4c9ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\go.mod",
+   "bytes": 35,
+   "sha256": "f118cdedb5d63637ba8a36696723fbdf17be574fc60edf26572cd16db669d957"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\smoke.go",
+   "bytes": 45,
+   "sha256": "e0396cad543d4f6a251f5dba03d560ef82ed3b2333d5f876b6206961913513ee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\COMMIT_EDITMSG",
+   "bytes": 8,
+   "sha256": "e80b71cd14d3cbd65f4173abcbfcf01a545dbca32a72d575108b553a648cc96f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\HEAD",
+   "bytes": 41,
+   "sha256": "f56e665fc670258a2e3b46086f261b42e17a86435af56cf75084157d4d90faa1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\config",
+   "bytes": 130,
+   "sha256": "05becdb83bb897f6103c8d91439e2e9092144edf5b3955a746fce4975c12bfdc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\description",
+   "bytes": 73,
+   "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\index",
+   "bytes": 209,
+   "sha256": "9aa6fd86f27f219a69a19d50e3e1f77f4a8221f55310f26cec27fbd01554db74"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\applypatch-msg.sample",
+   "bytes": 478,
+   "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\commit-msg.sample",
+   "bytes": 1972,
+   "sha256": "efc1401b0e99d1ff51494d154d98b46c1e99059bcd8bf9f73cecde19fd3eb23b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\fsmonitor-watchman.sample",
+   "bytes": 4611,
+   "sha256": "9159720099ad5595b8e66645cbfd47763c1e920f46e0b50ae75e642bbec57ef0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\post-update.sample",
+   "bytes": 189,
+   "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\pre-applypatch.sample",
+   "bytes": 424,
+   "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\pre-commit.sample",
+   "bytes": 1649,
+   "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\pre-merge-commit.sample",
+   "bytes": 416,
+   "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\pre-push.sample",
+   "bytes": 1374,
+   "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\pre-rebase.sample",
+   "bytes": 4898,
+   "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\pre-receive.sample",
+   "bytes": 544,
+   "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\prepare-commit-msg.sample",
+   "bytes": 1492,
+   "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\push-to-checkout.sample",
+   "bytes": 2783,
+   "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\sendemail-validate.sample",
+   "bytes": 2308,
+   "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\hooks\\update.sample",
+   "bytes": 3650,
+   "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\info\\exclude",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\logs\\HEAD",
+   "bytes": 323,
+   "sha256": "94a0a9cdd0f6bd530881312d6037ba1a60e6b000c70c5f2d0b662f3f6c0bdc35"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\logs\\refs\\heads\\main",
+   "bytes": 155,
+   "sha256": "5c013229c3c3be570c9558fc962576b5069cd54942ec2c7294aa1d7f1ec07d72"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\objects\\18\\a509ce16876271ee47dff92974597491eb5a86",
+   "bytes": 126,
+   "sha256": "42c1015406d778b3c40fb24ad85d8f8853ea578abb4aa9b9bf757fa7b90aefb7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\objects\\3d\\9d11e13a3768d0440a981325bff2d91f78f016",
+   "bytes": 51,
+   "sha256": "eb6b2c0e969459fa96cc3dc236d30108bb7d2884ab658359a90ea2cb11fee443"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\objects\\4a\\5fe926e3591f90443aa9b6b63e678b1f3fbc1c",
+   "bytes": 61,
+   "sha256": "1da4b596cd08e1b35190244d41a159eea1b06f9e2d7292f96fcfdffd7ba6b019"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\objects\\8a\\1ba500b3b8d3695b836f19b3a71ac77c9db3d1",
+   "bytes": 74,
+   "sha256": "afd63302bdf70fd45492bef8e5f9d0cb7692fb1ce6578b10a7bd1217091205f3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\objects\\bd\\80b812463df36f4d854ee9d1fb94e69d720ed9",
+   "bytes": 83,
+   "sha256": "cb192dc07195978400a301f501a099e84c161d33c0a1bb008d9d06a3d3905002"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\refs\\dwarf-harness\\colony",
+   "bytes": 41,
+   "sha256": "2787507e17bd2891f2858e02510d518d2aed2379b15fef728330a38aab01e579"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\owner-path-sentinel\\.git\\refs\\heads\\main",
+   "bytes": 41,
+   "sha256": "f56e665fc670258a2e3b46086f261b42e17a86435af56cf75084157d4d90faa1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\agent-apply.log",
+   "bytes": 618,
+   "sha256": "701f3fddcd2c9515928e127bb6d267beee4928e7afd8569556d6af7726b58e44"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\agent-prepare.log",
+   "bytes": 343,
+   "sha256": "d54f68b6e93f12b82bcf874b2057a53cb5107997eeef3f0f0ca88b3b1a85d768"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\agent.json",
+   "bytes": 195,
+   "sha256": "f9de9b0ffee523831199108759bbdc8e4a5008d151211e0429d3532062216331"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\agent.review.json",
+   "bytes": 2114,
+   "sha256": "14ba77716192eacedb5d3b84a592eeeea5d3eba866ede304c7388e6739191d1a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony-apply.log",
+   "bytes": 301,
+   "sha256": "f6b1cde1c0177af5ccd45c29234239170e8f88604931062d89af5e1089ab66be"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony-prepare.log",
+   "bytes": 231,
+   "sha256": "b93c75c9c0681b64b6f5696df2e114a6aab0eac767848bef7bdaff0e69e71796"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony.json",
+   "bytes": 4,
+   "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony.review.json",
+   "bytes": 659,
+   "sha256": "dd44bce17f1ebffcf60852895d83a5f325ecefbd7588c800fe0206bb0a988763"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\commands.json",
+   "bytes": 5812,
+   "sha256": "049d32886b0296c3b727dd81c3fe77536f24bf1b3e5cbf00cbcd9d392544d4b4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\instructions.txt",
+   "bytes": 60,
+   "sha256": "5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\main-register-refusal.log",
+   "bytes": 249,
+   "sha256": "4341df22402b3a1322259223c4db67b3b20330c2d6e00b872b0e8a28c181eaea"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\main-register.json",
+   "bytes": 112,
+   "sha256": "5e4ce1fa9fe5da3ddff15e014886e6c0cc273ad49d333c2a410c3773ee5d35b7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\shutdown.log",
+   "bytes": 126,
+   "sha256": "64e0d5a956e1bdf6f4f6b111a5677f315044aefeba412e6db1bb59dc0c21e2aa"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\start.log",
+   "bytes": 436,
+   "sha256": "cf4713656c0a12ae24bc291b970bdf88cb5a9ef743254d22716c698d96d3fff4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\stdin.txt",
+   "bytes": 180,
+   "sha256": "6f6da0063accf62ad023e29e724babeb7010be91dab9ca673db2d6e90e94c3d1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\terminal.log",
+   "bytes": 7399,
+   "sha256": "cf53d8737b5273fef07fc043dc57429159180aefe1af0b7895894e1a9fccc8dd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\workspace-apply.log",
+   "bytes": 309,
+   "sha256": "eb7be56d4fb1a8db124376e0575636376a2347242172275247560a50eed7f1a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\workspace-prepare.log",
+   "bytes": 190,
+   "sha256": "13e7b5df86a5dd09a52b3fac194aef4d8422197a8cc30cc0e057baa50b0550db"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\workspace.json",
+   "bytes": 115,
+   "sha256": "a6e258a456c1c742c8648f53de05e715bd1401479337aedd36dee2cf7df2a979"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\workspace.review.json",
+   "bytes": 2728,
+   "sha256": "67cb1cbe364825c8837f0b6dcc78513920fb2caf59514c1c3fa91d4a65d347a1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\colony.json",
+   "bytes": 64,
+   "sha256": "8687445c3b071fc02b5a56e64b90b9d4253755a46cb4fb3c8724abbe07063c4a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\Agent.md",
+   "bytes": 60,
+   "sha256": "5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\contexts\\01a28892-f47e-7cbc-8c7c-a99bf3498a31\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\contexts\\01a28892-f47e-7cbc-8c7c-a99bf3498a31\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\contexts\\01a28892-f47e-7cbc-8c7c-a99bf3498a31\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\core\\objects\\5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce",
+   "bytes": 60,
+   "sha256": "5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\agents\\Smoke\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\bodies\\28\\2893d2a584be3b18d92709e15d8f603a3b4d1c9ed63076a372338eb204129fb8",
+   "bytes": 480,
+   "sha256": "2893d2a584be3b18d92709e15d8f603a3b4d1c9ed63076a372338eb204129fb8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\bodies\\66\\6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\bodies\\a9\\a952eb8d7f2edeb08eac68b36ebd5d888bce3541aa458a9e38af337a4f1fe110",
+   "bytes": 515,
+   "sha256": "a952eb8d7f2edeb08eac68b36ebd5d888bce3541aa458a9e38af337a4f1fe110"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\log\\00000000000000000001.jsonl",
+   "bytes": 13217,
+   "sha256": "3c784ba661507f3025d4be838b16475e220b24eca3a16139f8a808ac1b8b6b7d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\workspaces\\empty",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\workspaces\\processes\\identity.json",
+   "bytes": 105,
+   "sha256": "2e06083a4bba400442004e5d2714bce732d9ef0ff45962b4f9fb2fe5de46b23c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-045420\\colony\\workspaces\\processes\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony-apply.log",
+   "bytes": 301,
+   "sha256": "f222dc9a7486c6c948cf040101f6fdac4e93f71806afa5458004598b1a38991d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony-prepare.log",
+   "bytes": 231,
+   "sha256": "292ce8d83fcc51cbc1179d3c1a2023c58f0808e64c72fbf7fb8e7e819a218e1c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony.json",
+   "bytes": 4,
+   "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony.review.json",
+   "bytes": 659,
+   "sha256": "0622869fcd1148f34be3f59fa7544fa95a50869de647262190be9df27515356a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\commands.json",
+   "bytes": 3300,
+   "sha256": "49de02484698fe7fe7913d2b508c7a8f92e9ef227b1e114a4465f3a9e984f4dc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\main-register-refusal.log",
+   "bytes": 249,
+   "sha256": "4341df22402b3a1322259223c4db67b3b20330c2d6e00b872b0e8a28c181eaea"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\main-register.json",
+   "bytes": 112,
+   "sha256": "5e4ce1fa9fe5da3ddff15e014886e6c0cc273ad49d333c2a410c3773ee5d35b7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\workspace-apply.log",
+   "bytes": 135,
+   "sha256": "97c1c247bdcda7afe97b50004ed3e0581b41a0feaa9a03dda381a721d72418df"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\workspace-prepare.log",
+   "bytes": 190,
+   "sha256": "170485fcfc4fb50ce5baa5431b441716b048385709e7131eeaf9dac8601cb195"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\workspace.json",
+   "bytes": 115,
+   "sha256": "a6e258a456c1c742c8648f53de05e715bd1401479337aedd36dee2cf7df2a979"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\workspace.review.json",
+   "bytes": 2728,
+   "sha256": "4d904a05e80c2716122c5177e3aa256e1a00eae123bcf448c6e9d4a9338b9f01"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony\\colony.json",
+   "bytes": 64,
+   "sha256": "11c6d9d1cb122337e32664e81c79b2f31dc7dc6b50ca5e0431455acaf532b868"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony\\log\\00000000000000000001.jsonl",
+   "bytes": 1884,
+   "sha256": "7a86b5a3fd45590709feecd9ebbf6838e3953f696bbb6325c60aafed9179356a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony\\workspaces\\empty",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony\\workspaces\\processes\\identity.json",
+   "bytes": 105,
+   "sha256": "1e548372ac41b8a98a9c8b8bad2b214497fb60bf3ca15ca95dd13c47a8ae08fc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051611\\colony\\workspaces\\processes\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\agent-apply.log",
+   "bytes": 618,
+   "sha256": "cb5345132ecce0777e4fa0c87c13bc3c1e08758234581d7da1abefde680fe048"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\agent-prepare.log",
+   "bytes": 343,
+   "sha256": "128e777bf54e72c232ed296db6b52b32bc61b27b032423cbb117ec5e391d61f3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\agent.json",
+   "bytes": 195,
+   "sha256": "683420439de90d2b91da0d428e6fca72a3ab52e8e7812557e24faf1408b00830"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\agent.review.json",
+   "bytes": 2114,
+   "sha256": "20b7fc7ad18400a5f30867300b10be8ebb66dcb70c5d7a7b7e3115ecaf3c2184"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\clone-repository.log",
+   "bytes": 135,
+   "sha256": "dc8622a26248afde904593fa407eaba4860b53bbf763d46b4abc20b07758d22f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony-apply.log",
+   "bytes": 301,
+   "sha256": "a74c756861396774e39e0af4478463e08eb9ffce3c5f7ce441ea454fafe9b839"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony-prepare.log",
+   "bytes": 231,
+   "sha256": "8b0f36a24bc6a3e0d8fe133f49a7fc7352b0e979a0f088ed35bb1b361e0c099c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony.json",
+   "bytes": 4,
+   "sha256": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony.review.json",
+   "bytes": 659,
+   "sha256": "1c889e23bb5569a86b16b6e1b71871d5b9a3e7c6eca4af256e96a66df33f7321"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\commands.json",
+   "bytes": 6593,
+   "sha256": "803e41d999d16b5a078043e9df8e3ed136360b398aa0dca6655d1e287454c0be"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\detach-repository.log",
+   "bytes": 32,
+   "sha256": "fdab43193bdfc4dab0cf97ce28eaea35d91c42a9f9cef843c2f633285df166cb"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\instructions.txt",
+   "bytes": 60,
+   "sha256": "5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\main-register-refusal.log",
+   "bytes": 249,
+   "sha256": "4341df22402b3a1322259223c4db67b3b20330c2d6e00b872b0e8a28c181eaea"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\main-register.json",
+   "bytes": 112,
+   "sha256": "5e4ce1fa9fe5da3ddff15e014886e6c0cc273ad49d333c2a410c3773ee5d35b7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\shutdown.log",
+   "bytes": 126,
+   "sha256": "8a8cfabba8808dcc2585a0e2a6ff8394f51eb967805cf9606ef130f2474234a6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\start.log",
+   "bytes": 436,
+   "sha256": "a1d1b1c0e7261e58edf4acd92d0d66b35a9a0abd0656599c410d6fb3ae758de8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\stdin.txt",
+   "bytes": 180,
+   "sha256": "6f6da0063accf62ad023e29e724babeb7010be91dab9ca673db2d6e90e94c3d1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\terminal.log",
+   "bytes": 7419,
+   "sha256": "735c2adf961de7f694b975945f3c5f935548bac285809d61e8c40c4a00b01bad"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\workspace-apply.log",
+   "bytes": 309,
+   "sha256": "c237b47ab5172c6b559cc24f63456ff6b68eae663d8ae39c84a9baa2af52f1ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\workspace-prepare.log",
+   "bytes": 190,
+   "sha256": "272645d596eff6b1130811c2b8f813c952f0916b491346d40a3d7406cb5ba5a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\workspace.json",
+   "bytes": 136,
+   "sha256": "8f87026697825c69a4d4f28cc06c0db05426a93ad1d77f3852b2e7c5f75a57e3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\workspace.review.json",
+   "bytes": 2748,
+   "sha256": "f6296d20b14bae50319f5dee5ef0a4a772de4d566ead2c40eebdc365b1616bfd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\colony.json",
+   "bytes": 64,
+   "sha256": "262a8c6bd7564846474b443771b5f1f069c185a4c7d78231762a27c309b098a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\Agent.md",
+   "bytes": 60,
+   "sha256": "5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\contexts\\01a288a7-ae93-7655-b21e-49fd80d373c0\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\contexts\\01a288a7-ae93-7655-b21e-49fd80d373c0\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\contexts\\01a288a7-ae93-7655-b21e-49fd80d373c0\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\core\\objects\\5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce",
+   "bytes": 60,
+   "sha256": "5c711c4210c407dd60dd558b41205490dba8eafe51f923a68bd81834812389ce"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\agents\\Smoke\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\bodies\\28\\2893d2a584be3b18d92709e15d8f603a3b4d1c9ed63076a372338eb204129fb8",
+   "bytes": 480,
+   "sha256": "2893d2a584be3b18d92709e15d8f603a3b4d1c9ed63076a372338eb204129fb8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\bodies\\66\\6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\bodies\\a9\\a952eb8d7f2edeb08eac68b36ebd5d888bce3541aa458a9e38af337a4f1fe110",
+   "bytes": 515,
+   "sha256": "a952eb8d7f2edeb08eac68b36ebd5d888bce3541aa458a9e38af337a4f1fe110"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\log\\00000000000000000001.jsonl",
+   "bytes": 13237,
+   "sha256": "1c239000b0f0c05fe00dc46da4e2aea2356a4523a6fb6a747811b07ae8a404ca"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\workspaces\\empty",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\workspaces\\processes\\identity.json",
+   "bytes": 105,
+   "sha256": "6f57f077feca8467443be14e7ec27e0533ec187592896f40e210f0e11185f6da"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\colony\\workspaces\\processes\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\go.mod",
+   "bytes": 38,
+   "sha256": "82cf138f0e08d636ba8db0a895cb4cf9c75d1d0137b15f0fddcdc47aec332551"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\smoke.go",
+   "bytes": 48,
+   "sha256": "25e57737eabfc9f1cda4608a39ed28a064590255c373daf55d736b6ab565b1b8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\HEAD",
+   "bytes": 41,
+   "sha256": "f56e665fc670258a2e3b46086f261b42e17a86435af56cf75084157d4d90faa1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\config",
+   "bytes": 354,
+   "sha256": "82a9f7585de7042e3b12dc0ca7e1219e7f8e1707b1aec7f254c56c27893f85c2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\description",
+   "bytes": 73,
+   "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\index",
+   "bytes": 209,
+   "sha256": "2c1dcd70c369152d6aa76b7991038e305f4497589254aa8feff039be664ed86a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\packed-refs",
+   "bytes": 112,
+   "sha256": "6a369100e12ac1e8afdb186363622b5db6af3eb3afe46e088b72a5881d9f4d0f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\applypatch-msg.sample",
+   "bytes": 478,
+   "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\commit-msg.sample",
+   "bytes": 1972,
+   "sha256": "efc1401b0e99d1ff51494d154d98b46c1e99059bcd8bf9f73cecde19fd3eb23b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\fsmonitor-watchman.sample",
+   "bytes": 4611,
+   "sha256": "9159720099ad5595b8e66645cbfd47763c1e920f46e0b50ae75e642bbec57ef0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\post-update.sample",
+   "bytes": 189,
+   "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\pre-applypatch.sample",
+   "bytes": 424,
+   "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\pre-commit.sample",
+   "bytes": 1649,
+   "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\pre-merge-commit.sample",
+   "bytes": 416,
+   "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\pre-push.sample",
+   "bytes": 1374,
+   "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\pre-rebase.sample",
+   "bytes": 4898,
+   "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\pre-receive.sample",
+   "bytes": 544,
+   "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\prepare-commit-msg.sample",
+   "bytes": 1492,
+   "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\push-to-checkout.sample",
+   "bytes": 2783,
+   "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\sendemail-validate.sample",
+   "bytes": 2308,
+   "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\hooks\\update.sample",
+   "bytes": 3650,
+   "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\info\\exclude",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\logs\\HEAD",
+   "bytes": 402,
+   "sha256": "56a57f0979a1395703e282bee697ac2efc468d91a0703a24997299c94f4b0970"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\logs\\refs\\heads\\main",
+   "bytes": 234,
+   "sha256": "cb44bb41a3bf8d406b5365bb9b790fd7e72299526b9cad5623edab4b25f43c64"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\logs\\refs\\remotes\\origin\\HEAD",
+   "bytes": 234,
+   "sha256": "cb44bb41a3bf8d406b5365bb9b790fd7e72299526b9cad5623edab4b25f43c64"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\objects\\18\\a509ce16876271ee47dff92974597491eb5a86",
+   "bytes": 126,
+   "sha256": "42c1015406d778b3c40fb24ad85d8f8853ea578abb4aa9b9bf757fa7b90aefb7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\objects\\3d\\9d11e13a3768d0440a981325bff2d91f78f016",
+   "bytes": 51,
+   "sha256": "eb6b2c0e969459fa96cc3dc236d30108bb7d2884ab658359a90ea2cb11fee443"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\objects\\4a\\5fe926e3591f90443aa9b6b63e678b1f3fbc1c",
+   "bytes": 61,
+   "sha256": "1da4b596cd08e1b35190244d41a159eea1b06f9e2d7292f96fcfdffd7ba6b019"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\objects\\8a\\1ba500b3b8d3695b836f19b3a71ac77c9db3d1",
+   "bytes": 74,
+   "sha256": "afd63302bdf70fd45492bef8e5f9d0cb7692fb1ce6578b10a7bd1217091205f3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\objects\\bd\\80b812463df36f4d854ee9d1fb94e69d720ed9",
+   "bytes": 83,
+   "sha256": "cb192dc07195978400a301f501a099e84c161d33c0a1bb008d9d06a3d3905002"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\objects\\e7\\76610ae41df76777cc2e6972eacd902f5197cc",
+   "bytes": 73,
+   "sha256": "b711f121d6fe3e731dd8b3b469bb686e3850e73f5f88b88abb62a4909f887725"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\refs\\dwarf-harness\\colony",
+   "bytes": 41,
+   "sha256": "6e1ec2af1517bcc54956f306cdd20ab31b45d96f54baa92d59148893b446c89f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\refs\\heads\\main",
+   "bytes": 41,
+   "sha256": "f56e665fc670258a2e3b46086f261b42e17a86435af56cf75084157d4d90faa1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s2-evidence\\smoke\\run-20261218-051658\\owner-path-sentinel\\.git\\refs\\remotes\\origin\\HEAD",
+   "bytes": 30,
+   "sha256": "2bb6a24aa0fc6c484100f5d51a29bbad841cd2c755f5d93faa204e5dbb4eb2b4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\commands.jsonl",
+   "bytes": 26202,
+   "sha256": "0b6ab68f49967e2ed2efd44f56b4c509914cff1bcb89fa00cf0a676140cbb841"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\dwarf-harness.exe",
+   "bytes": 25238016,
+   "sha256": "4ad610807076593f9b21c96c81f1400c28e7857de7e9ed21814c1e9f8620dd90"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\files.json",
+   "bytes": 1156,
+   "sha256": "b474ec6969f523d6823e82078a81574e0a88875f811962f783b9a28b87deadd0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-cmd_dwarf-harness-imports.log",
+   "bytes": 788,
+   "sha256": "021ee9142c98a23b90a310f229894dd3fe01764b3b1e78c65226bc8c387a3f65"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-cmd_dwarf-harness-testimports.log",
+   "bytes": 773,
+   "sha256": "1c050808dd65b2a4bef0baeb4a3d3f07293e133861f2780689152bc000f5fabe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-cmd_dwarf-harness-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-contract_launcher-imports.log",
+   "bytes": 100,
+   "sha256": "0b98b8330e68a8cd3de941868ce59a282dbc1ab5570ec458e07a8dac91b92ca1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-contract_launcher-testimports.log",
+   "bytes": 74,
+   "sha256": "e0ffa96fdaca69a02bf66d21413ef063979e448789502d8f9a9ab09edce29139"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-contract_launcher-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_agents-imports.log",
+   "bytes": 959,
+   "sha256": "e7923a7631116e47f81148707faa49c75566f562cd7e682e16ffe30e9c6e5fdd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_agents-testimports.log",
+   "bytes": 1084,
+   "sha256": "a4d26ea7be99b32ab256a7264918e7f0e81a2de6a0ec367b7d5619665a282b44"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_agents-xtestimports.log",
+   "bytes": 605,
+   "sha256": "81615a5344f8be77e5134e910cb6c4bb9b79fdda815e3179f8ccbad057dd3936"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_host-imports.log",
+   "bytes": 804,
+   "sha256": "1136110d253c916fb9f12349cf9c2c2fc57c3b0877e3f7cf6d3eef8bd2df1781"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_host-testimports.log",
+   "bytes": 705,
+   "sha256": "886e3cf7b039414881d87b535c771f9789eb4ec4bb901cb8335872d5556896e5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_host-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_inspection-imports.log",
+   "bytes": 402,
+   "sha256": "91a43660141b0e7abf92808f7537b36142f641ecbef0917a33c34685197a18c5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_inspection-testimports.log",
+   "bytes": 292,
+   "sha256": "010811f43a6755b72ddcde263c7ec043c8c4efe2757ff0e60aeee171bdd25228"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_inspection-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_launcherclient-imports.log",
+   "bytes": 199,
+   "sha256": "6d7ee19ba97f833887390625fd51065663ca551a73c64456a07b4f8978820acc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_launcherclient-testimports.log",
+   "bytes": 203,
+   "sha256": "b95186f630c3efada56309cde31b79c19e8f2ed5c1115fcdaba96a1413ed2833"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_launcherclient-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_terminal-imports.log",
+   "bytes": 343,
+   "sha256": "3567df60b4b006a0500d546c0dda6ff3ccaf66d1e820cac418185942a1fd370b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_terminal-testimports.log",
+   "bytes": 231,
+   "sha256": "7804d07326ff96b4b742511c879b644e5a30e102e54686b18a48508702d953a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_terminal-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_validation-imports.log",
+   "bytes": 494,
+   "sha256": "b3e0231189f58cfc90b21fb7e596d58f5e3f0d80bb4f11ea9042819d9a61c79d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_validation-testimports.log",
+   "bytes": 445,
+   "sha256": "23fedaf3b12e359ac863602e81a643c57d8df693802fa1199a5d41abf42f1692"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_validation-xtestimports.log",
+   "bytes": 204,
+   "sha256": "c2920910b3301c86c947c98a3139ae08f4fcec1406ec03a29eb75360e8452018"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_winexec-imports.log",
+   "bytes": 261,
+   "sha256": "d2f8b5808298a8449509a55422704feb082a51d86109d50e6318d2dee0008b18"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_winexec-testimports.log",
+   "bytes": 325,
+   "sha256": "5c097ec07678b471f69ae8f95f23a44d60617287ab731e9b44b16254c4987ae4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-internal_core_winexec-xtestimports.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-cmd_dwarf-harness.log",
+   "bytes": 16505,
+   "sha256": "49097f2a2e8f30245dc988e8a9a93441a56f323281c03082b9093523dcf37be9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-contract_launcher.log",
+   "bytes": 8950,
+   "sha256": "b8c99da29c18126fe1fc984796054bed7edc325df0e5574f231d4f22e53c6f14"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_agents-half1.log",
+   "bytes": 14057,
+   "sha256": "e9eda74c3b4add4961cfaa0a2a09a8f18a60f5fe8226f65e6d8dcba758c8c797"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_agents-half2.log",
+   "bytes": 535771,
+   "sha256": "a76a74879e431a854f1bc3e17491f2ea704330b83f07be1e842fe9e8496ee10f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_host.log",
+   "bytes": 2077,
+   "sha256": "8acfb947218148ff843d90728a9dd77670b9fb50d3f8c91b486c81c249540c7f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_inspection.log",
+   "bytes": 4471,
+   "sha256": "e8aafb84fe8ec868096db7a28e4825247730fb814a6bc76e2fcbaf04d349e3b3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_launcherclient.log",
+   "bytes": 1415,
+   "sha256": "32c8b3b35c86ce0280d48a2a6e1fb4f923f5a3baf24545975a09a79ace410557"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_terminal.log",
+   "bytes": 20741,
+   "sha256": "fe2f8706543cc82133a5d9e8b0bbe4a24697f8b6c15d9328c4a519c14916dabb"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_validation.log",
+   "bytes": 10645,
+   "sha256": "1b42f1837c26b64d99a5d210d6c8866584e8da001bae020f58e671027cc0513f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-plain-internal_core_winexec.log",
+   "bytes": 4462,
+   "sha256": "a03a7042383cb749b3bf3476312b2de41d773589c49dc1a5920cefe33a36f55a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-race-internal_core_agents.log",
+   "bytes": 16840,
+   "sha256": "cf9a796e8f24acbf266ec8fe22964ed5e62460338db2c5bb9abc3bac23460fd7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-race-internal_core_host.log",
+   "bytes": 2078,
+   "sha256": "03bd8cb56957db8b0cb1ae2e4f8ac4e27e13a287664c33fd4925c7591905b970"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-race-internal_core_inspection.log",
+   "bytes": 4471,
+   "sha256": "0c1f304344f11eeb75e59b6b0d604ac5c1dc46fb71ac77155951993f60bf8fbf"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-staticcheck-darwin-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-staticcheck-darwin-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-staticcheck-host.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-staticcheck-linux-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-staticcheck-linux-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-staticcheck-windows-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-tidy.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-vet-darwin-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-vet-darwin-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-vet-host.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-vet-linux-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-vet-linux-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\final-vet-windows-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\hashes.json",
+   "bytes": 3115,
+   "sha256": "59a74bda8df8cd153b99382b43dde535011e22ae349275eee317732607be6314"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\imports.json",
+   "bytes": 3566,
+   "sha256": "e92aa4131b2b752c5fbc4582157c2cabecc0b25ace7553b3e7dba7428bf79679"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\pm-rebase-agents.log",
+   "bytes": 68,
+   "sha256": "6987afecb22abca0f6eb953d5cc76f2f6426abd17a3ddd06e32b13964d89b8af"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\pm-rebase-plain.log",
+   "bytes": 208,
+   "sha256": "7f71d21721c3a624cd38d482c630d00f6e67216c324db0ba623195dbe96b928a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\pm-rebase-validation.log",
+   "bytes": 72,
+   "sha256": "b0a666310dde432c9ffe60423a12c39372553d6da3479d054a97ad70f259576c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\pm-rebase-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\report-base.json",
+   "bytes": 10360,
+   "sha256": "3b8d740d723fa2c2cd605fa86811e39d6efeedb0b795f0c1b5e3044d92bd2251"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\report.json",
+   "bytes": 62952,
+   "sha256": "547c1ae1d2eeb47600ee41b5d3acbe3eee374aa8c3c56553f9945ffa88f8fd5b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\slice-targeted-fixed.log",
+   "bytes": 1276,
+   "sha256": "f7a0c83984103f3e963d35b2443ad56cc25875ebdb195b4b272d944d25ada470"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\slice-targeted.log",
+   "bytes": 660,
+   "sha256": "23530e931f850e4cde5bbeb59e825c9ffb98c85d06533d6054a6e357239b715c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke-build.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke-run.log",
+   "bytes": 90,
+   "sha256": "1a5de09ae461eeca80edae9a299317615dfba71cdb7d8f7baf80288acb2ebb93"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke.py",
+   "bytes": 3876,
+   "sha256": "b9c98f834b9d9767a9d024da81e0d3a58511cfc7c4d1e9b7290fb35c585f2092"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\spend-correction-cut.log",
+   "bytes": 345,
+   "sha256": "6801ff60c80c3c2ac25b9876b2a28bd26056aff0f3a896953ffe65b07d14a446"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\spend-correction-fixed.log",
+   "bytes": 485,
+   "sha256": "9840f78b8bed62fffb92d6b417e1ed81e803f0cb15c81ae9c811eb5ddaa5035d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\spend-edges.log",
+   "bytes": 761,
+   "sha256": "5cfaa26bc74eb2a73b573b33349fca0b3c8e37af6f8b360b9b2f0ab492b466a4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\spend-first.log",
+   "bytes": 241,
+   "sha256": "85e4ebe1809ee6f213f4c91955ccde680a9415212e44c4a4a7f926363ddd2590"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\staticcheck.exe",
+   "bytes": 17340928,
+   "sha256": "1b69624c604856978b4a06e554b7dac1668799f6348633b1ae210d9c1e9eb6ca"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\storage-first.log",
+   "bytes": 1115,
+   "sha256": "90e2b68deba4eae768322208170690e7cfa4554a3dc2de2b6d7bfc789b108521"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\tasks-diagnose.log",
+   "bytes": 2285,
+   "sha256": "f15151d32303a901308acf84a3ae73733bd2cbf60c3c61924d73aed2753f1e44"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\tasks-first.log",
+   "bytes": 2285,
+   "sha256": "4f435c04fd4346a8dc746b29484740dbe01d59377d451c571d723795c401fe3d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\tasks-fixed.log",
+   "bytes": 155,
+   "sha256": "ad43374b618a39265798127d5ae0889b8f6abe8deeae6daf3af721211c6bb912"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\tasks-page-diagnose.log",
+   "bytes": 69437,
+   "sha256": "fccbfef49aa2415d4a70ec250188c8b824247462e95101be293cfcf7cf046b66"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\tasks-wire-diagnose.log",
+   "bytes": 2340,
+   "sha256": "c70521fe725b8074eaa11660342f5631bb9f007166aea46b79c803a056cf5ba9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\timing.json",
+   "bytes": 4876,
+   "sha256": "a46ee2d12d3a644bae4f400a98fdcf39932e68ae724f42f2598b6ba7ad5a1b68"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\cmd_dwarf-harness.imports.txt",
+   "bytes": 788,
+   "sha256": "021ee9142c98a23b90a310f229894dd3fe01764b3b1e78c65226bc8c387a3f65"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\cmd_dwarf-harness.testimports.txt",
+   "bytes": 773,
+   "sha256": "1c050808dd65b2a4bef0baeb4a3d3f07293e133861f2780689152bc000f5fabe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\contract_launcher.imports.txt",
+   "bytes": 100,
+   "sha256": "0b98b8330e68a8cd3de941868ce59a282dbc1ab5570ec458e07a8dac91b92ca1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\contract_launcher.testimports.txt",
+   "bytes": 74,
+   "sha256": "e0ffa96fdaca69a02bf66d21413ef063979e448789502d8f9a9ab09edce29139"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_agents.imports.txt",
+   "bytes": 959,
+   "sha256": "e7923a7631116e47f81148707faa49c75566f562cd7e682e16ffe30e9c6e5fdd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_agents.testimports.txt",
+   "bytes": 1084,
+   "sha256": "a4d26ea7be99b32ab256a7264918e7f0e81a2de6a0ec367b7d5619665a282b44"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_host.imports.txt",
+   "bytes": 804,
+   "sha256": "1136110d253c916fb9f12349cf9c2c2fc57c3b0877e3f7cf6d3eef8bd2df1781"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_host.testimports.txt",
+   "bytes": 700,
+   "sha256": "46196a9c874526db28c018263f8712e81b691524d439cdb6508e347b6f70e2af"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_inspection.imports.txt",
+   "bytes": 293,
+   "sha256": "f78245a09184f25880534e31197b4431ebe9760c7902c5c41b515ca34019ce98"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_inspection.testimports.txt",
+   "bytes": 268,
+   "sha256": "6a9b5003be1994a3ee0128ac733f4add1a84d49155d3173873ac28965cbb3b9f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_launcherclient.imports.txt",
+   "bytes": 199,
+   "sha256": "6d7ee19ba97f833887390625fd51065663ca551a73c64456a07b4f8978820acc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_launcherclient.testimports.txt",
+   "bytes": 203,
+   "sha256": "b95186f630c3efada56309cde31b79c19e8f2ed5c1115fcdaba96a1413ed2833"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_terminal.imports.txt",
+   "bytes": 343,
+   "sha256": "3567df60b4b006a0500d546c0dda6ff3ccaf66d1e820cac418185942a1fd370b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_terminal.testimports.txt",
+   "bytes": 231,
+   "sha256": "7804d07326ff96b4b742511c879b644e5a30e102e54686b18a48508702d953a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_validation.imports.txt",
+   "bytes": 494,
+   "sha256": "b3e0231189f58cfc90b21fb7e596d58f5e3f0d80bb4f11ea9042819d9a61c79d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_validation.testimports.txt",
+   "bytes": 445,
+   "sha256": "23fedaf3b12e359ac863602e81a643c57d8df693802fa1199a5d41abf42f1692"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_winexec.imports.txt",
+   "bytes": 261,
+   "sha256": "d2f8b5808298a8449509a55422704feb082a51d86109d50e6318d2dee0008b18"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\base-imports\\internal_core_winexec.testimports.txt",
+   "bytes": 325,
+   "sha256": "5c097ec07678b471f69ae8f95f23a44d60617287ab731e9b44b16254c4987ae4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\commands.json",
+   "bytes": 5829,
+   "sha256": "3c854d977b96fdab2c37749cdd7e2500e2c9af6b886cb8863abcdc920a0ad5c4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\gofmt-check.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\gofmt-write.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\hashes.json",
+   "bytes": 342,
+   "sha256": "8c3f0d0d4cf6a2fb71cab7878f77ba87f17ec0f043fb554343c958de2708e4af"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\plain-inspection.log",
+   "bytes": 5439,
+   "sha256": "185c6fac99a655ef00efab6abf536d748d20cafc98199f412fe352b216752098"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\plain-winexec.log",
+   "bytes": 4462,
+   "sha256": "beea93703e4e90f03c689ba565289fbf6bbd88f32f3592130e650e5851dcbc52"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\race-inspection.log",
+   "bytes": 5439,
+   "sha256": "a514e2ef69ce384f615efd1251aa057ff474eafd3aac18d6ef7ae7dc8c21798d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\report-base.json",
+   "bytes": 5216,
+   "sha256": "88b655f8704e28b0f2eba969c33c2c5e4fe859d8cdbcc5a4d8a7603571342c9b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\report.json",
+   "bytes": 11699,
+   "sha256": "180d1d97a86a0fc657e6ec92e7111b4a47133a4d964dd111d571f55eacc997c8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\staticcheck-darwin-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\staticcheck-darwin-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\staticcheck-linux-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\staticcheck-linux-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\staticcheck-windows-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\vet-darwin-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\vet-darwin-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\vet-linux-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\vet-linux-arm64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\fix1\\vet-windows-amd64.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\agent-apply.log",
+   "bytes": 617,
+   "sha256": "e8ac1d0cb1660932d1680ad27b3f2a50cf79486b50ebc7eddca188f1e6728e47"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\agent-review.log",
+   "bytes": 342,
+   "sha256": "30f8daee8a42d83b8f5fec46d18b6ba56503a7a9251756a003d8528928441748"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\agent.json",
+   "bytes": 193,
+   "sha256": "499a6a8917a637879ecc1b73f3df3ab435940fba9f1e35800c2a74331c5fce5b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\agent.review.json",
+   "bytes": 2094,
+   "sha256": "8fd94cd493d494cd58ecd529269bdf616e5a8967792e5d9a4cb048f54cb9998a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\baseline.log",
+   "bytes": 1397,
+   "sha256": "4df067cd6502f24c196cdeb5e7985517f4c851ad7811ffca34e988d13fb99f2b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\clone.log",
+   "bytes": 124,
+   "sha256": "fce59d865f38541742722306b292660aaec72b2b0a17d8514b561e97ba4a19fd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony-apply.log",
+   "bytes": 300,
+   "sha256": "195a5fd309eb355f9ddf98749cac24357eca91bd7739c1c42223ab42eea20b11"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony-review.log",
+   "bytes": 230,
+   "sha256": "d2f2cab9fefb857ccfe286e679913f3bb864f5c79d8e767ed7b849522835c941"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony.review.json",
+   "bytes": 659,
+   "sha256": "216b7066b69d5ccffa14b603f40864acd4a801e90fcf5497a8e6371f8cd15592"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\commands.json",
+   "bytes": 8778,
+   "sha256": "bc05faf0a9b76b014ba4096d45794c79d6f91c6dea30fbea5314640f33b17549"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\context-apply.log",
+   "bytes": 669,
+   "sha256": "02b62fa5cf6d8e07aea0f6d12c9279eb944d8eb498ff9ec652de26ffda69a438"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\context-review.log",
+   "bytes": 394,
+   "sha256": "7964b1d3ee92172b43058e57abe2e78bac007a364a1a7a9d7664153691be44a7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\context.json",
+   "bytes": 42,
+   "sha256": "504230320800b2df82a04d85dfee88dd18de75c5296af9fef725eac9ba8124b7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\context.review.json",
+   "bytes": 1867,
+   "sha256": "cf6fe229b44335876a2d48bb783101717711cfbdfbef15b3e565560e655e62b4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\detach.log",
+   "bytes": 31,
+   "sha256": "62b2c5b08447bcadb59bffa2c53d15b17501ad5399b062d2551d2287febdfd7b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\instructions.txt",
+   "bytes": 45,
+   "sha256": "42e76b31cc358d361d5fdbb3d0650d2d592aac662e1c52bd3d28188638a2c7c2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\proof.json",
+   "bytes": 454,
+   "sha256": "92768bd2a1978b0a70794d70c8ded658c34ef6cfcc648d812316026d1c19b398"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\shutdown.log",
+   "bytes": 124,
+   "sha256": "9993741170ddf1160938f1da4f52cd3765f5ac92847f71ac9d2caa6ddb876b48"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\start.log",
+   "bytes": 431,
+   "sha256": "6628037d5cfe192fd4778c8797057182e9566d475406d9cfdfd363188baa4875"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\stdin.txt",
+   "bytes": 71,
+   "sha256": "88c8c406b82d8900b4e6321dc42687794f56f9c0640908ca1bb62ffc07ebefc6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\task-apply.log",
+   "bytes": 297,
+   "sha256": "3592eb85aad466a2e88cb7ca35a5c8ab9b605dacdfdd9e8236cbb06e4fbc2613"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\task-review.log",
+   "bytes": 228,
+   "sha256": "f39036d95d83c10aa66460d3c3ed334cc7c25fed95335adbaf4340cc23fa03ea"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\task.json",
+   "bytes": 198,
+   "sha256": "8b2b8f5b6fc0023601ce5cd8000573c41023fc84404e05653c9d84ab8cc93fdd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\task.review.json",
+   "bytes": 1668,
+   "sha256": "ed69519ac1897e30c41e82ddb72cd1a8c8acdb69db652b29f1815a790852b275"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\terminal.log",
+   "bytes": 3116,
+   "sha256": "dfef9c42ef7d859f5d596071f13a1171abaa6efe1588e2406e1a2b6ad1139c24"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\workspace-apply.log",
+   "bytes": 308,
+   "sha256": "a7a9163364c612998690aa67b39a3b035cb41cf7b75b705a151825f0b01400ff"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\workspace-review.log",
+   "bytes": 189,
+   "sha256": "e584cc33817a1b186b7a49cb719e4f9d8818f07e2ae70e2f0c970f00f6620b34"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\workspace.json",
+   "bytes": 125,
+   "sha256": "d22707d3f39f2f21b0167d95ea350cd2e3a023b278dadacbd4f5da51f70f6bcd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\workspace.review.json",
+   "bytes": 2739,
+   "sha256": "804d1055dc54a25058c66b4c40aff7635973bf8be8baf2b775c5fb5e7616510f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\colony.json",
+   "bytes": 64,
+   "sha256": "5c4182a43a2b76193d938cb3431990ff4d5f05472d14e50a6d9a94f4a2e1dbb8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\Agent.md",
+   "bytes": 45,
+   "sha256": "42e76b31cc358d361d5fdbb3d0650d2d592aac662e1c52bd3d28188638a2c7c2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\contexts\\01a288d0-6e0b-7ee0-9505-16f549a047bb\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\contexts\\01a288d0-6e0b-7ee0-9505-16f549a047bb\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\contexts\\01a288d0-6e0b-7ee0-9505-16f549a047bb\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\contexts\\01a288d0-6ff0-7040-bce3-455053c98753\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\contexts\\01a288d0-6ff0-7040-bce3-455053c98753\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\contexts\\01a288d0-6ff0-7040-bce3-455053c98753\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\core\\objects\\42e76b31cc358d361d5fdbb3d0650d2d592aac662e1c52bd3d28188638a2c7c2",
+   "bytes": 45,
+   "sha256": "42e76b31cc358d361d5fdbb3d0650d2d592aac662e1c52bd3d28188638a2c7c2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\agents\\Smoke\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\bodies\\28\\2893d2a584be3b18d92709e15d8f603a3b4d1c9ed63076a372338eb204129fb8",
+   "bytes": 480,
+   "sha256": "2893d2a584be3b18d92709e15d8f603a3b4d1c9ed63076a372338eb204129fb8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\bodies\\66\\6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\bodies\\a9\\a952eb8d7f2edeb08eac68b36ebd5d888bce3541aa458a9e38af337a4f1fe110",
+   "bytes": 515,
+   "sha256": "a952eb8d7f2edeb08eac68b36ebd5d888bce3541aa458a9e38af337a4f1fe110"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\bodies\\e4\\e479f5e42c0fcf98b17dcd0376e75aa9e0e3a3f3cfcd4ae6a8d6c9dd26caae44",
+   "bytes": 28,
+   "sha256": "e479f5e42c0fcf98b17dcd0376e75aa9e0e3a3f3cfcd4ae6a8d6c9dd26caae44"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\log\\00000000000000000001.jsonl",
+   "bytes": 23776,
+   "sha256": "95659976d0fae24e6f92c62072d964b49339e98499f04e24b90b1442a3a479bc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\workspaces\\empty",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\workspaces\\processes\\identity.json",
+   "bytes": 105,
+   "sha256": "9622f12befbf8b1416233545780f95206fbde44fc68d181b060abaf08848a54f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\colony\\workspaces\\processes\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\go.mod",
+   "bytes": 38,
+   "sha256": "82cf138f0e08d636ba8db0a895cb4cf9c75d1d0137b15f0fddcdc47aec332551"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\smoke.go",
+   "bytes": 48,
+   "sha256": "25e57737eabfc9f1cda4608a39ed28a064590255c373daf55d736b6ab565b1b8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\HEAD",
+   "bytes": 41,
+   "sha256": "f56e665fc670258a2e3b46086f261b42e17a86435af56cf75084157d4d90faa1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\config",
+   "bytes": 354,
+   "sha256": "82a9f7585de7042e3b12dc0ca7e1219e7f8e1707b1aec7f254c56c27893f85c2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\description",
+   "bytes": 73,
+   "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\index",
+   "bytes": 209,
+   "sha256": "d23e7eed63017d9aa02b9a57dbb0d6e91077599fe777c7f65a11036b759a0348"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\packed-refs",
+   "bytes": 112,
+   "sha256": "6a369100e12ac1e8afdb186363622b5db6af3eb3afe46e088b72a5881d9f4d0f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\applypatch-msg.sample",
+   "bytes": 478,
+   "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\commit-msg.sample",
+   "bytes": 1972,
+   "sha256": "efc1401b0e99d1ff51494d154d98b46c1e99059bcd8bf9f73cecde19fd3eb23b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\fsmonitor-watchman.sample",
+   "bytes": 4611,
+   "sha256": "9159720099ad5595b8e66645cbfd47763c1e920f46e0b50ae75e642bbec57ef0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\post-update.sample",
+   "bytes": 189,
+   "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\pre-applypatch.sample",
+   "bytes": 424,
+   "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\pre-commit.sample",
+   "bytes": 1649,
+   "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\pre-merge-commit.sample",
+   "bytes": 416,
+   "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\pre-push.sample",
+   "bytes": 1374,
+   "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\pre-rebase.sample",
+   "bytes": 4898,
+   "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\pre-receive.sample",
+   "bytes": 544,
+   "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\prepare-commit-msg.sample",
+   "bytes": 1492,
+   "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\push-to-checkout.sample",
+   "bytes": 2783,
+   "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\sendemail-validate.sample",
+   "bytes": 2308,
+   "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\hooks\\update.sample",
+   "bytes": 3650,
+   "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\info\\exclude",
+   "bytes": 240,
+   "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\logs\\HEAD",
+   "bytes": 402,
+   "sha256": "b07da02ce11c1db884dc97263c763095c42907390dce85d9dff9308c686d203a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\logs\\refs\\heads\\main",
+   "bytes": 234,
+   "sha256": "a6874baeaac2ed2f189ca23b2cdfb815756d7888cb45c1d171a11ff6f2d3cb68"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\logs\\refs\\remotes\\origin\\HEAD",
+   "bytes": 234,
+   "sha256": "a6874baeaac2ed2f189ca23b2cdfb815756d7888cb45c1d171a11ff6f2d3cb68"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\objects\\18\\a509ce16876271ee47dff92974597491eb5a86",
+   "bytes": 126,
+   "sha256": "42c1015406d778b3c40fb24ad85d8f8853ea578abb4aa9b9bf757fa7b90aefb7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\objects\\3d\\9d11e13a3768d0440a981325bff2d91f78f016",
+   "bytes": 51,
+   "sha256": "eb6b2c0e969459fa96cc3dc236d30108bb7d2884ab658359a90ea2cb11fee443"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\objects\\4a\\5fe926e3591f90443aa9b6b63e678b1f3fbc1c",
+   "bytes": 61,
+   "sha256": "1da4b596cd08e1b35190244d41a159eea1b06f9e2d7292f96fcfdffd7ba6b019"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\objects\\8a\\1ba500b3b8d3695b836f19b3a71ac77c9db3d1",
+   "bytes": 74,
+   "sha256": "afd63302bdf70fd45492bef8e5f9d0cb7692fb1ce6578b10a7bd1217091205f3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\objects\\bd\\80b812463df36f4d854ee9d1fb94e69d720ed9",
+   "bytes": 83,
+   "sha256": "cb192dc07195978400a301f501a099e84c161d33c0a1bb008d9d06a3d3905002"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\objects\\e6\\5b72777719e348fd7afba75aa6c6c50a7547e1",
+   "bytes": 74,
+   "sha256": "8eb7f9a852ac82951a6fa746e5576e2964f962814d5c5c6a05508abc3bfddf01"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\refs\\dwarf-harness\\colony",
+   "bytes": 41,
+   "sha256": "f5f4cf03240e5545b6b2e38faa20842eb235a7e03875a3e8ad165031eec9abbd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\refs\\heads\\main",
+   "bytes": 41,
+   "sha256": "f56e665fc670258a2e3b46086f261b42e17a86435af56cf75084157d4d90faa1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s3-evidence\\smoke\\run-20261218-060129\\repository\\.git\\refs\\remotes\\origin\\HEAD",
+   "bytes": 30,
+   "sha256": "2bb6a24aa0fc6c484100f5d51a29bbad841cd2c755f5d93faa204e5dbb4eb2b4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\build-decoder.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\build-final-decoder.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\build-final-smoke.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\build-smoke.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\codec-dev.log",
+   "bytes": 69,
+   "sha256": "e1cdcf93fd629628cb630133bc20ae9a20ffa8991db9f4070784d6ce36e6e34b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\commands.jsonl",
+   "bytes": 17887,
+   "sha256": "e3df9983715c5ea70346ffc15d1e9368f758c07eb82e88b15d9bb9b3da9c6850"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\commit-msg.txt",
+   "bytes": 691,
+   "sha256": "676017d39b18835737649d867ae82e721f00099031697a8c4557b4b8be2026ff"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\decode.exe",
+   "bytes": 4391936,
+   "sha256": "fd91bedf75ca66ed2f7044d3d6bb18ece45eba2575157e357fd74fa91381e389"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\decode.go",
+   "bytes": 978,
+   "sha256": "072c19de8374afa0eed380cd715f1781c8c4b9f0b24d06af1a200a1782f845ef"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\dwarf-harness.exe",
+   "bytes": 25598464,
+   "sha256": "0954606686d40481d5331c5d314adaa0ffb465d3a4f13154be9510241145f94d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\export-dev-1.log",
+   "bytes": 335,
+   "sha256": "b77f2c8770c3de5bc62ce9a9e432eaf51096abf700e1aca0e18d5de519304cb0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\export-dev-2.log",
+   "bytes": 995,
+   "sha256": "0be01df95bb2617dc336ae26d44a8e13e6a17ab8418343f27c8819d19fe29558"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\export-dev-3.log",
+   "bytes": 7968,
+   "sha256": "539e4189a62bd68d3008a8899fd8b6ba70367cf1f5c13834f889b5bcc39430a3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\export-dev-4.log",
+   "bytes": 5962,
+   "sha256": "20a55aac228f649d84e9ba3f9c4ee492fd93f56fb8eb06d4cee2d96dbb0c5ba2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\export-dev-6.log",
+   "bytes": 7441,
+   "sha256": "716390a6d09d55e48996aef68272131fab23d71a0ccd07a3ff907dfe32ae77a5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-hashes.json",
+   "bytes": 3346,
+   "sha256": "7439ac8fadcf7f13f8f961a5f983d4431afa4f0f3dfecba8c50be75fa71209f8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-hashes.log",
+   "bytes": 3400,
+   "sha256": "af00ff23686b7420fc0edd852cbc649c3a0b1858f091a57ed8cb852b1900b3e0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-commands.jsonl",
+   "bytes": 5145,
+   "sha256": "e46fd180fbd5afbd529ae2cc3140ef5e4a86b585cced53c803ccbf664171ccd4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-final-hashes.log",
+   "bytes": 634,
+   "sha256": "5e5ae83348b47880f8b45d24a4d9bff4a061a2fb18a6e9c25b099ad9a246dcf2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-format-final.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-plain-.-contract-ledgerexport.log",
+   "bytes": 3566,
+   "sha256": "1a25738a94171723af96fc5b91c6e50d0a46a698049de8ca38a7e3fbffa591d5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-plain-.-internal-core-host.log",
+   "bytes": 2673,
+   "sha256": "ba961782655e03b755cd0528ae3c1ad454f3fa1dc0c4c2f60b0a65c3b1ad9296"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-plain-.-internal-core-inspection.log",
+   "bytes": 6519,
+   "sha256": "4901c5f6db76bc17fd7ed2333fc7c4c03d4e978119226bd9e9b4fa6179c3aa99"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-plain-.-internal-core-terminal.log",
+   "bytes": 22781,
+   "sha256": "c3475870896fffc87fa95dd9feb1176c5b2149202380a9c6c8fdf755ede86e82"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-race-host.log",
+   "bytes": 2674,
+   "sha256": "02f1ab83de59a5d9da4678323a0992c7a3728683530efc34ccba75f413a830db"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-race-inspection.log",
+   "bytes": 6519,
+   "sha256": "1da7f2676fc59e432ddcbecded4287a2aff8adde7f5420e27b69bbfc08b6e4f9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-regressions.log",
+   "bytes": 1058,
+   "sha256": "b0fc705c1e12623a7d08f590f1874f2f5b90816a94c783025e5b479f74431684"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-support-regression.log",
+   "bytes": 317,
+   "sha256": "2cf853f0a488cd69580154ac62055914c1ab85df1a0bdb37128bbd0bd17d1884"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix1-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-commands.jsonl",
+   "bytes": 4009,
+   "sha256": "aa3a34c65558156ddb65442403642034f00ff59c8565119b00ed235b5e7f1512"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-docs-gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-docs-plain.log",
+   "bytes": 70,
+   "sha256": "02b0200b4d6860fff96de20518156851f07a763158ee3f7b62ec63029eb4a8f4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-docs-staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-final-hashes.log",
+   "bytes": 442,
+   "sha256": "b8688521ce2b1f032e85efe56193e03b22f167ec349601203000003987d0eb75"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-gofmt-write.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-hashes.log",
+   "bytes": 352,
+   "sha256": "177d0e600f3ecc3677d0d0648ac5c6ec111bd6b440837be905a941dd677421dc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-plain.log",
+   "bytes": 32261,
+   "sha256": "fddfd489b2757b08716ea944578169922ff99be0bdd22d86311c74a13fa661e7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-race.log",
+   "bytes": 6807,
+   "sha256": "1855f512e14b09b3a3ff7b098ef35f529421110b7fa50e0462ca0f25a21223c0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\fix2-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\format.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\gofmt.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\golden-pointer.log",
+   "bytes": 216,
+   "sha256": "077b5c21caa4d62be112d5ff67311eba2e6360762d67a330186062fb09ebc31c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\golden.log",
+   "bytes": 216,
+   "sha256": "b0242c8e181349d9c655458e6f4c05894e1cc5bb5e892ef696bcc1aba8fd8ea8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\host-export-dev-1.log",
+   "bytes": 327,
+   "sha256": "a589c196634117931d71f1010954e52fb56d1ddfb2000b7b734167c381db8e8d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\host-export-dev-2.log",
+   "bytes": 247,
+   "sha256": "3025c5483d301ec1d198f537816f83dd10211f8c0433e908a73f7da094425120"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\host-export-dev-5.log",
+   "bytes": 667,
+   "sha256": "8c48d6451e654c113a92cbad12a27d70e49b594867102d2fcb0cfb5d90eb7439"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\import-audit-fixed.log",
+   "bytes": 3532,
+   "sha256": "6ac372f0b0be1bfb81e19e48ebd2bd56c8ed98a1b9ac768cd8cace520db80d88"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\import-audit.log",
+   "bytes": 713,
+   "sha256": "004f2eba8f9668d3dcf8354a2f37bb65e6e24dd7ec46e77ad03f624319705dbd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-cmd-dwarf-harness.log",
+   "bytes": 16541,
+   "sha256": "10801924c79a0d1f4bb0c6db19ef5d4e51e8cba58015879b57a371bb774b966f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-contract-launcher.log",
+   "bytes": 8950,
+   "sha256": "7f75f4e15d4d67e9c28b94459a147fee64e001d74a9bc9c9eb11a2618854bef9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-contract-ledgerexport.log",
+   "bytes": 3566,
+   "sha256": "1b4627776e835c55d34fc0493fd475718459eed7aecbb140bb85e619f04bf0e9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-internal-core-host.log",
+   "bytes": 2673,
+   "sha256": "33c567edea2b253dc3970696c365ffbd5276fb6a97a78296ef708b4318552048"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-internal-core-inspection.log",
+   "bytes": 6279,
+   "sha256": "a485a7f24de81f089bdea3e2b83afe1b764f095bfe199a31eb8e4dd2eb8bd136"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-internal-core-launcherclient.log",
+   "bytes": 1415,
+   "sha256": "ff9066904758789e877fdfd063b2b19e757d6f24357456cc0901eba918f3ddcd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-internal-core-setup.log",
+   "bytes": 2515,
+   "sha256": "8c17759bb2162fc1d39d5e0ec495a2a48365d8f9252d94d5e1c965b7e2bf3794"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\plain-internal-core-terminal.log",
+   "bytes": 22781,
+   "sha256": "b14b7d49a2c8b52bfc370df0c3e8998a96bac58de386dae04bd5af904197f41f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\pm-rebase-plain.log",
+   "bytes": 141,
+   "sha256": "a6b85c2f15175b8b2c303ff791ec32d964203f914fb917f3cffad0908aeda9c6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\pm-rebase-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\pm-rename-host.log",
+   "bytes": 667,
+   "sha256": "fb31503b70805ff8eede2c213873c3f33d915b82005ce3e84af4149252cb0af7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\pm-rename-vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\race-host.log",
+   "bytes": 2674,
+   "sha256": "53bdba59c8654a6fed0cbbce088016983a95dbf578a2fb0fa0dfd4b3dd9a9234"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\race-inspection.log",
+   "bytes": 6279,
+   "sha256": "2336c686b465c65aeb6125cd5e54f23257807a4290fbc6cfb505daf2ddc5cdd7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke-final.log",
+   "bytes": 90,
+   "sha256": "c9f45a0a9677c00631def9a88e98d9bdbe8a506b2a99a7def2d246d67b91c532"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke.log",
+   "bytes": 90,
+   "sha256": "c650e778a1afe0c482865221bfd5f1cf56ac5ec999872e3bc84f083f0f731fe0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke.py",
+   "bytes": 3714,
+   "sha256": "513535542de36c9fd7e9c8fb655a30237ae6fdec0a44cc45f5f603a1572e335b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\staticcheck.exe",
+   "bytes": 17340928,
+   "sha256": "1b69624c604856978b4a06e554b7dac1668799f6348633b1ae210d9c1e9eb6ca"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\staticcheck.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\vet.log",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\cmd_dwarf-harness.imports.txt",
+   "bytes": 788,
+   "sha256": "021ee9142c98a23b90a310f229894dd3fe01764b3b1e78c65226bc8c387a3f65"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\cmd_dwarf-harness.testimports.txt",
+   "bytes": 773,
+   "sha256": "1c050808dd65b2a4bef0baeb4a3d3f07293e133861f2780689152bc000f5fabe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\contract_launcher.imports.txt",
+   "bytes": 100,
+   "sha256": "0b98b8330e68a8cd3de941868ce59a282dbc1ab5570ec458e07a8dac91b92ca1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\contract_launcher.testimports.txt",
+   "bytes": 74,
+   "sha256": "e0ffa96fdaca69a02bf66d21413ef063979e448789502d8f9a9ab09edce29139"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_host.imports.txt",
+   "bytes": 804,
+   "sha256": "1136110d253c916fb9f12349cf9c2c2fc57c3b0877e3f7cf6d3eef8bd2df1781"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_host.testimports.txt",
+   "bytes": 705,
+   "sha256": "886e3cf7b039414881d87b535c771f9789eb4ec4bb901cb8335872d5556896e5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_inspection.imports.txt",
+   "bytes": 402,
+   "sha256": "91a43660141b0e7abf92808f7537b36142f641ecbef0917a33c34685197a18c5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_inspection.testimports.txt",
+   "bytes": 292,
+   "sha256": "010811f43a6755b72ddcde263c7ec043c8c4efe2757ff0e60aeee171bdd25228"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_launcherclient.imports.txt",
+   "bytes": 199,
+   "sha256": "6d7ee19ba97f833887390625fd51065663ca551a73c64456a07b4f8978820acc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_launcherclient.testimports.txt",
+   "bytes": 203,
+   "sha256": "b95186f630c3efada56309cde31b79c19e8f2ed5c1115fcdaba96a1413ed2833"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_setup.imports.txt",
+   "bytes": 689,
+   "sha256": "56e51753869a2cd6b2c15c13a17b4f188cfa848bcede25bfc662470744e245c6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_setup.testimports.txt",
+   "bytes": 467,
+   "sha256": "c0075b4db48609fe13137b1bd1a186614afad1af18f8f2339d1b40f2eb96a655"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_terminal.imports.txt",
+   "bytes": 343,
+   "sha256": "3567df60b4b006a0500d546c0dda6ff3ccaf66d1e820cac418185942a1fd370b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\base-imports\\internal_core_terminal.testimports.txt",
+   "bytes": 231,
+   "sha256": "7804d07326ff96b4b742511c879b644e5a30e102e54686b18a48508702d953a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports\\contract_ledgerexport.imports.txt",
+   "bytes": 45,
+   "sha256": "3f92a16ec774c633deb6bcb2cda39e602f8ecad1c09dadacc1608326be75c640"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports\\standard.txt",
+   "bytes": 7381,
+   "sha256": "9cbc251c90266127e2d5dfba5259628c8e3bbd50fc48c21cbb580f6e03187e92"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\audit.json",
+   "bytes": 3376,
+   "sha256": "c74991428f969cfb83b87f8f228cb2d42374969cfb5bfbce5aec6240ae5b85f0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\cmd_dwarf-harness.imports.txt",
+   "bytes": 788,
+   "sha256": "021ee9142c98a23b90a310f229894dd3fe01764b3b1e78c65226bc8c387a3f65"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\cmd_dwarf-harness.testimports.txt",
+   "bytes": 773,
+   "sha256": "1c050808dd65b2a4bef0baeb4a3d3f07293e133861f2780689152bc000f5fabe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\contract_launcher.imports.txt",
+   "bytes": 116,
+   "sha256": "8ed208b449a5d56ba9942a63f8fb3f1098233cb83c27c309ce5e992068dfd6d7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\contract_launcher.testimports.txt",
+   "bytes": 74,
+   "sha256": "e0ffa96fdaca69a02bf66d21413ef063979e448789502d8f9a9ab09edce29139"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\contract_ledgerexport.imports.txt",
+   "bytes": 106,
+   "sha256": "a4772f9f4ee4030f08bb9bafca0e984993c6c8f9f21d0947733508efa4655080"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\contract_ledgerexport.testimports.txt",
+   "bytes": 27,
+   "sha256": "ce9c94d59ce383e83f09e440d5eba89190e841bfa9a298fa0a5adc550c50c661"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_host.imports.txt",
+   "bytes": 804,
+   "sha256": "1136110d253c916fb9f12349cf9c2c2fc57c3b0877e3f7cf6d3eef8bd2df1781"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_host.testimports.txt",
+   "bytes": 767,
+   "sha256": "8f183555a104009ac57506ad4a1dd3ddecebc5b651c33a30df5feabd6a03c07d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_inspection.imports.txt",
+   "bytes": 469,
+   "sha256": "95812a909eb67eb4859219fc643151954308f2369a33d83628e3d299f9fe59fe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_inspection.testimports.txt",
+   "bytes": 355,
+   "sha256": "f28462111d137b091882988dfc164407360bce8a92d026733c1a5c142899161f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_launcherclient.imports.txt",
+   "bytes": 199,
+   "sha256": "6d7ee19ba97f833887390625fd51065663ca551a73c64456a07b4f8978820acc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_launcherclient.testimports.txt",
+   "bytes": 203,
+   "sha256": "b95186f630c3efada56309cde31b79c19e8f2ed5c1115fcdaba96a1413ed2833"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_setup.imports.txt",
+   "bytes": 746,
+   "sha256": "ad1b092adbd3b698c2f6497f8511ecc2759016787be98ddced50bc90562240d0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_setup.testimports.txt",
+   "bytes": 467,
+   "sha256": "c0075b4db48609fe13137b1bd1a186614afad1af18f8f2339d1b40f2eb96a655"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_terminal.imports.txt",
+   "bytes": 414,
+   "sha256": "226e72def77694cd8bef03d74c5a71ba9137b2347fe2e193d43c6c7fa2d10f0a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\internal_core_terminal.testimports.txt",
+   "bytes": 380,
+   "sha256": "25927b3a9b958e3dfdb706f99061722ddd285534a4c33cdb0dbfcb211cafcd75"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\final-imports-fixed\\standard.txt",
+   "bytes": 7381,
+   "sha256": "9cbc251c90266127e2d5dfba5259628c8e3bbd50fc48c21cbb580f6e03187e92"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\agent-apply.log",
+   "bytes": 616,
+   "sha256": "659904af4e7fc7f6beb0aa4ed86cf4c3fafb6acaa2ef2435ebb6533865e12160"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\agent-evidence.jsonl",
+   "bytes": 10235,
+   "sha256": "1b8e207ff10963d139b3a213e492dba4d1a9c5a0192a5d0e567e8b0ee5ee6e61"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\agent-review.log",
+   "bytes": 342,
+   "sha256": "f046c716db5de4177523af24ceae7d826a2f4b613070bee1f4a7d199caf16bb5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\agent.json",
+   "bytes": 193,
+   "sha256": "17c42d558c2f55181103400ab84f0b5ad39f76374cd6295d101d87eb9cef683a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\agent.review.json",
+   "bytes": 2110,
+   "sha256": "251408fc691cd6bc24d156fd3c0e2ab434aaead0fec582bbbd2d114734bec373"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony-apply.log",
+   "bytes": 300,
+   "sha256": "f95631b3675a283fd4c0b4b3ccbda7986ac23fe826d8a793ab3a8fd465bd64b6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony-review.log",
+   "bytes": 230,
+   "sha256": "090605a453bb755427ecf3d9b8e023fce6df164c15787377af1cc3b8e33596d5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony.review.json",
+   "bytes": 659,
+   "sha256": "48bc85e611a64e0f7a43bbd55bd656425f82bf29bff8a754043ec5027d1088ef"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\commands.json",
+   "bytes": 5853,
+   "sha256": "9413cfd9252d5c5f834968813d91d12f00c1519ce7eff3f500fb744929a53de6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\context-apply.log",
+   "bytes": 669,
+   "sha256": "3cd3898900d717a14c71a58f2f9fc41698a566760122f7f4ae21feedcbef38fe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\context-review.log",
+   "bytes": 394,
+   "sha256": "c695b4ea17b3d08b69129748ab66a674730073be5b8dced973f4b64df182bf79"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\context.json",
+   "bytes": 42,
+   "sha256": "504230320800b2df82a04d85dfee88dd18de75c5296af9fef725eac9ba8124b7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\context.review.json",
+   "bytes": 1867,
+   "sha256": "402cbe0c378f883ea936ad4cdfbab20d8ba4771b259601325540f77028197712"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\decode.log",
+   "bytes": 618,
+   "sha256": "2abcba4655d130d027457ba4005337221566fd2e8b150124fecbc02be8487db5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\first-export.log",
+   "bytes": 1396,
+   "sha256": "31fae29b1865226ee0f4009574b475b0c93b515a2507d33dac58e3d55f6d9472"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\instructions.txt",
+   "bytes": 57,
+   "sha256": "e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\proof.json",
+   "bytes": 5840,
+   "sha256": "4ab18f2d7e6fef2ddf47844d86186154c6d55ae6bc345b0ebe5508cf85e909af"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\second-export.log",
+   "bytes": 1462,
+   "sha256": "56c6b5761e5aed916cd7ecacca4111a97549f2f4ace3bda854a0a87f1510fef0"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\shutdown.log",
+   "bytes": 124,
+   "sha256": "1c466c09ef54422ed0e7aea290b9b1cca3ac08f8be12d22ff724b462c93836a2"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\start.log",
+   "bytes": 431,
+   "sha256": "e2a9b5362b25a54708b5248ea8f97de5304402126bdaf15bf7a4b9f5706e5f8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\stdin.txt",
+   "bytes": 286,
+   "sha256": "05174600fb5de25522298bde7665bb4a9272584d203de7ac49cdd7974be2bfb6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\colony.json",
+   "bytes": 64,
+   "sha256": "41a28d6ea2b137447fca2f6965cd9093b9e94d2ee865a12bd31bf35fe1c5f606"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\Agent.md",
+   "bytes": 57,
+   "sha256": "e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\contexts\\01a28909-5ff2-7f33-9912-773faae20e7c\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\contexts\\01a28909-5ff2-7f33-9912-773faae20e7c\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\contexts\\01a28909-5ff2-7f33-9912-773faae20e7c\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\contexts\\01a28909-6074-739e-a3a9-db1ae42cdf7c\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\contexts\\01a28909-6074-739e-a3a9-db1ae42cdf7c\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\contexts\\01a28909-6074-739e-a3a9-db1ae42cdf7c\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\core\\objects\\e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480",
+   "bytes": 57,
+   "sha256": "e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\agents\\Smoke\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\log\\00000000000000000001.jsonl",
+   "bytes": 14831,
+   "sha256": "5eae44fc01b2ed9d925e707e8ffa20dc14372988c7d84f48434925a210e47135"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\workspaces\\empty",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\workspaces\\processes\\identity.json",
+   "bytes": 105,
+   "sha256": "da2d5bf616ed5c878278ffe4ba8af0ecd42cd318104c327e4a8825d84ec04558"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-070342\\colony\\workspaces\\processes\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\agent-apply.log",
+   "bytes": 616,
+   "sha256": "473b26865475c6305cb26e94f506e2cf492f766747de152863482fdc2ba4ae5d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\agent-evidence.jsonl",
+   "bytes": 10235,
+   "sha256": "69f5e6ea6a25d380e8feeeff6119d9af5215a15137817cceb5b1c055d698ed01"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\agent-review.log",
+   "bytes": 342,
+   "sha256": "79b057d85c57be6e6ebf2ce3e3c941deaa1fd3da37ad0ab0dfb545ff9607c906"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\agent.json",
+   "bytes": 193,
+   "sha256": "3eff64bad41b33666a690a7a2325d0305d06676df4f8072d36fd833129bc49dc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\agent.review.json",
+   "bytes": 2110,
+   "sha256": "772586127e9c13c134a812f26b36ab41d0aedf6fc2051f43231c411a020f8656"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony-apply.log",
+   "bytes": 300,
+   "sha256": "a39c1109af67165c64398a929cf31b8455d8fa84d2223cf7bf7ce88a3c94c3ca"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony-review.log",
+   "bytes": 230,
+   "sha256": "f2e6a869d40d46221f784a360daa8062a1f3a875a50e05e7cf4fc2086114c889"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony.json",
+   "bytes": 2,
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony.review.json",
+   "bytes": 659,
+   "sha256": "48a260fd55a2cd900df9521a83ca05eeae2b42007ecb3e5329c58804bdad7799"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\commands.json",
+   "bytes": 5853,
+   "sha256": "1134cbf8810a5666cc6a0804f4a4472edb73fa3b64b3b392c80b9b3deca0201e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\context-apply.log",
+   "bytes": 669,
+   "sha256": "d57e543e179e8454f52b9f99304f33553c46726590b6f3bd99f4cfa5475f76a9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\context-review.log",
+   "bytes": 394,
+   "sha256": "850cdc4789cd0efeb4daec31b7b648ecbdcd3784682099e4942f5630cc753b27"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\context.json",
+   "bytes": 42,
+   "sha256": "504230320800b2df82a04d85dfee88dd18de75c5296af9fef725eac9ba8124b7"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\context.review.json",
+   "bytes": 1867,
+   "sha256": "202821e0af94618c8981d3004ce75e60a9a9fa8ef8c8b58e27b4d0394faafbb1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\decode.log",
+   "bytes": 618,
+   "sha256": "38c722072a01cb7ed7d82549482befbef6ef73010c39ffc327c75b9f6336de69"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\first-export.log",
+   "bytes": 1396,
+   "sha256": "86648e6378c7dc71a8b00709df99401d703a485181c94962b1f78490d68b942b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\instructions.txt",
+   "bytes": 57,
+   "sha256": "e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\proof.json",
+   "bytes": 5840,
+   "sha256": "92ed767250b9befe17fa5b64ae4386f8de22fc2cb07038baa20d80a37679129e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\second-export.log",
+   "bytes": 1462,
+   "sha256": "8f1506a54f439ed1eccfadd02c645782230529d96ccad9b8a9274a00beb08e1e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\shutdown.log",
+   "bytes": 124,
+   "sha256": "10899e060bad30af05fdc0357874687a5f9eac421386121496ab2c40d577a8a6"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\start.log",
+   "bytes": 431,
+   "sha256": "a55dbd348125f306e240480b2a7aad375cc31d8928bed596e15978c0b0d104cf"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\stdin.txt",
+   "bytes": 286,
+   "sha256": "0e27031522ee6d0e2efc2f38423c79fd7f8c014c6da1594f22e7a7ce341db758"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\colony.json",
+   "bytes": 64,
+   "sha256": "4b3444d57ae7086ffbbb55538ce44f099659ddafdfe8a906f5bdfa3604f576e1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\Agent.md",
+   "bytes": 57,
+   "sha256": "e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\contexts\\01a28914-53cd-7d33-b388-b4432db5156b\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\contexts\\01a28914-53cd-7d33-b388-b4432db5156b\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\contexts\\01a28914-53cd-7d33-b388-b4432db5156b\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\contexts\\01a28914-544a-7e2f-98cd-c0f930619016\\Handoff.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\contexts\\01a28914-544a-7e2f-98cd-c0f930619016\\Memory.md",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\contexts\\01a28914-544a-7e2f-98cd-c0f930619016\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\core\\objects\\e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480",
+   "bytes": 57,
+   "sha256": "e0de229054833ac8131f39f9b0b86b82ccc1474f9476b62454520781e6930480"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\agents\\Smoke\\core\\objects\\e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\log\\00000000000000000001.jsonl",
+   "bytes": 14831,
+   "sha256": "febd4106e71363f78d2d4239a6d52494ed2e5b91a100e2238cba08ac966f2492"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\workspaces\\empty",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\workspaces\\processes\\identity.json",
+   "bytes": 105,
+   "sha256": "d5af9d2dd939e6f353e2c717b90204da5523b1281fb0ee1a115089ee89a08e11"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\worktrees\\dwarf-harness\\t151-s4-evidence\\smoke\\run-20261218-071540\\colony\\workspaces\\processes\\lock",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\0_Check result.txt",
+   "bytes": 3248,
+   "sha256": "e4db0efa914665fdb3a6e064f20780761fc5612ee0e0cc7e1fa8ec4765414c50"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\1_Check _ windows-amd64 (agents).txt",
+   "bytes": 41402,
+   "sha256": "7737becf9f208b1d7ed721f609dfe39541bd980b45a9175aef02d9ef98efe2e5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\2_Check _ macos-arm64.txt",
+   "bytes": 49955,
+   "sha256": "c0c5ad827cc8b2f5994bdefc9d675ff3cbbdf66b80af697f9dbb5de8988ddc8f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\3_Check _ windows-amd64 (others).txt",
+   "bytes": 54949,
+   "sha256": "6e4d5e27d92196ce8e5247485b4ce4878280a9c3a0f052a0ec974a2d9e015a39"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\4_Check _ linux-amd64.txt",
+   "bytes": 48858,
+   "sha256": "01a99193e97a1db9732b2affb3826154ef80d240ff4d8ce8bd5cc08adcbe6c40"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\5_changes.txt",
+   "bytes": 26020,
+   "sha256": "0c7eda628ddce95b0c7a089e8bf41a473e86f6f9b5108f6f70981975052d6458"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\Check _ linux-amd64\\system.txt",
+   "bytes": 696,
+   "sha256": "de958cd2fe484b32e8f3388132d66c9aa40c066d861178b88f97604641000011"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\Check _ macos-arm64\\system.txt",
+   "bytes": 692,
+   "sha256": "9b76d0eec6f56b79c9c03d4aac9fbb9a79ac772179daf51a2a60a07f08c4daad"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\Check _ windows-amd64 (agents)\\system.txt",
+   "bytes": 696,
+   "sha256": "fe82194785596a1d68e6f8ec4a6809624dae5b63e930db66748e0befeadc5d6a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\Check _ windows-amd64 (others)\\system.txt",
+   "bytes": 696,
+   "sha256": "a319f01c48d79f1128bd6134086c9b68e3f73ae6111309e9e7722913ce73a962"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\Check result\\system.txt",
+   "bytes": 582,
+   "sha256": "b402b54f67a6b9a7d5289a7f3551467925f3da80a9589626db50f5bf10ee8189"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\Documents\\PROJECTS\\DwarfHarness\\CI Logs\\Run 50300931945\\changes\\system.txt",
+   "bytes": 584,
+   "sha256": "38a0a09efc29ceb53f86e03e20171be913ec3f175a751fc01640045818bcba9e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-brief.md",
+   "bytes": 110830,
+   "sha256": "1d6d57c56511f51ef412b16b876e4e24c6dc6ef0a714daefd6d6bbdf6f572c35"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-drafter-assignment.md",
+   "bytes": 7780,
+   "sha256": "12f7d2aaf99377941405ab304a2189ea5d25aa2dbe06d80032ea669aaafc9089"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-edits-v1-drafter.md",
+   "bytes": 86440,
+   "sha256": "a2feaa2337fa9bec90c3c015fc9a384668ffd2a409d87528430d59198603e7df"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-edits-v2.md",
+   "bytes": 107975,
+   "sha256": "662eac84706a4586b49944373fbaa326b9d400c1326d93687e29a65c8af6e098"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-edits-v3.md",
+   "bytes": 108378,
+   "sha256": "450ec8944351b2876f353effbeec6c30346618d0f1e59aed34d40d8dd9ba4156"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-edits-v4.md",
+   "bytes": 113487,
+   "sha256": "f87fbc9b82989295d91aedc702b3a4086ac887bbcf8fe61161e4b9e302fddd93"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-edits-v5.md",
+   "bytes": 113784,
+   "sha256": "405826f5669dc8a16932602b666a8f2ab93496be12b939f0bbd3af73b57e6d49"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-edits.md",
+   "bytes": 86440,
+   "sha256": "a2feaa2337fa9bec90c3c015fc9a384668ffd2a409d87528430d59198603e7df"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-review-request.md",
+   "bytes": 3849,
+   "sha256": "d299c99b23660674671f4104ea525ff1528fcc8c93525dc768fc1e66aa49935d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-close-review.md",
+   "bytes": 13024,
+   "sha256": "5253d53b5d027e9821f5a853078ce392682d9d9d7aed4ba3b809cd4b7294dcaa"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-design-assignment.md",
+   "bytes": 11058,
+   "sha256": "e1025e6f127d077ea1fa04054b08a1f5572c41d7b7b4525df500fe92f0d9bc69"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-docs-notes.md",
+   "bytes": 59722,
+   "sha256": "5a32581b8a72cf847a9bb27963ace4ce6c4027d7291b63e351602d30b344350d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-ruling-request.md",
+   "bytes": 7309,
+   "sha256": "2aeaaf04145f1273820094cc746ab5fe5f91d455cbb283ede95cb744a900a02b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-ruling.md",
+   "bytes": 37691,
+   "sha256": "aee79a6d6f9f501dc03e4501be42132235dad8a344da513ae33f5c697ff95596"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-assignment.md",
+   "bytes": 12067,
+   "sha256": "925f3733adfed5f989cef8bb39c68ec2d3f278804d3e0b737b3f84cde6811e7e"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-fix1-report.md",
+   "bytes": 10108,
+   "sha256": "c3b700febdaa766f4bc26834579a3efc0e2b0be59fae71f268ac272095f90c30"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-fix1-rereview-request.md",
+   "bytes": 2387,
+   "sha256": "f148b0efb7b6945be40df3e009d678bef4b6e0d5c9421a44595173f67a9155a1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-fix1-rereview.md",
+   "bytes": 6860,
+   "sha256": "b092d7fd602c74b03a1a88d6a80bca9d2a58178c6b074b7076bfadd5e97e14d3"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-fix1.diff",
+   "bytes": 17801,
+   "sha256": "cea2ee475c154447a43349366af579fe8aafdf6e30b2ebc153cd9d8cab69d1b9"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-report.md",
+   "bytes": 20726,
+   "sha256": "ec36c77da2d6045ce90b892a28d2bf0849631b20bdbdfa17919f60f496abbcbc"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-review-request.md",
+   "bytes": 5686,
+   "sha256": "534c2523a56efffba78435fe86259d475178d21325a53c0d3e81e27b1975677c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-review.md",
+   "bytes": 12108,
+   "sha256": "6a38a20fbab758e55a9eb6d2fe14e716d9986cd62861a8dbdbcabdf9b6f6a458"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1-source-map.md",
+   "bytes": 62982,
+   "sha256": "8d9a523ddc614e9c12d0980c9c3999ba41acdb1f644936f342de4d9d2fd611b8"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s1.diff",
+   "bytes": 122318,
+   "sha256": "9639bcbecdad12c37dab3811fba0e24fb4ccf634a4460f0cda6c99d4f36f2926"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-assignment.md",
+   "bytes": 15454,
+   "sha256": "5bd838e0899c61b66a41eda59b18258df201e1c7e5dc71cb5dbc7d81056ca0f4"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-fix-report.md",
+   "bytes": 2164,
+   "sha256": "7a6660e8870de9bf44a2e8989bce197cb13a9315cfaa4e379c1b6bcf3c691867"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-fix.diff",
+   "bytes": 2345,
+   "sha256": "0d3a021667b545b4a2a228776a0ae08ac2cce718b9d426a6bc9b7b9a09e2a215"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-fix1-report.md",
+   "bytes": 7283,
+   "sha256": "cfd5c0b92a33e7b0a94f3af4e9aaac38267b464fd85a68943c7ea9318883f75f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-fix1-rereview-request.md",
+   "bytes": 3031,
+   "sha256": "bb357fe7305baccd44170216459978c60551f6bae3bac3546ee4ee54ee496c28"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-fix1-rereview.md",
+   "bytes": 7060,
+   "sha256": "7fc9a0445ef6c36f43fdf6051a2907093f74624a62a95ab39f100661a46a03ea"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-fix1.diff",
+   "bytes": 20656,
+   "sha256": "306162ecc3908bb893761fdfdb333829ec3e82b5fb68a54d5727ccd76ec1ba9c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-report-yield.md",
+   "bytes": 17852,
+   "sha256": "10c4da0fb6d0c56a5e06d00b5889097be9a3a8881b62a05388ca78c963e28400"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-review-request.md",
+   "bytes": 5965,
+   "sha256": "773f20880b1b5f919df8d9fb568b21e24a3fe22c1afcd5b11a63f4a3732fa413"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2-review.md",
+   "bytes": 16359,
+   "sha256": "8634001251df6de5007f173774f8d05817fba994abf39dcd7ef8bf562183ba0c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s2.diff",
+   "bytes": 158662,
+   "sha256": "99f5ed2b870659e46c6e094e72d36b50bc57cf6987a7bb8d08f48a3af5606ebd"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-assignment.md",
+   "bytes": 12285,
+   "sha256": "7df1a044388524b41aaa448a8c61d11c0be28530a6e90bfd611878fbdf8bc985"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-fix1-report.md",
+   "bytes": 7877,
+   "sha256": "4fe90805bc041bc75d17c4b56ead864dea688fc0aa920d27f8e0218303b5719f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-fix1-rereview-request.md",
+   "bytes": 2194,
+   "sha256": "4be5919eff06208ddfe0cc180b903c4de1b655a620cbde29603e43f0c6b905ee"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-fix1-rereview.md",
+   "bytes": 5068,
+   "sha256": "28d98928107f9740f564f9c61d3f654660e0187c42b67f642c5d46c7089927fa"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-fix1.diff",
+   "bytes": 3518,
+   "sha256": "033f7f95aa30035e3d171fa7e171ac6942e92f54ed6ae4c5924c2fe93afcb82b"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-report-yield.md",
+   "bytes": 18654,
+   "sha256": "719e4de24eaeb1ccad9190b6c63462e9d8b45e7605d447ba55336cbaca5dd123"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-review-request.md",
+   "bytes": 6206,
+   "sha256": "6e1a04a7300aad61c53dfde48bc725cbc3d2e8cd4e62a0a11cb88e0f8f3dba87"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-review.md",
+   "bytes": 15182,
+   "sha256": "09f97ad71891366b8a596d7a9bfb048764ff9f4fe43ee0993c1b9373dd0e0337"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3-storage-map.md",
+   "bytes": 54858,
+   "sha256": "57f87230ed86ff5b90fa0dbbb5bfa944a570fc8f3aa7d8da5da18aabc7302e55"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s3.diff",
+   "bytes": 112336,
+   "sha256": "7d19ed41c539ae2000423924e26bade19f8e3de350eb2db332fac6fadd53856c"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-assignment.md",
+   "bytes": 9433,
+   "sha256": "60d62f743ffe27f548408e8af47551c0a59b33f90d97d879082478a9ce36983d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix1-report.md",
+   "bytes": 10401,
+   "sha256": "3e68287ea98f5be33ce4249477d1370ac52f55fb61756c7e36e13050b5ce5c3a"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix1-rereview-request.md",
+   "bytes": 2718,
+   "sha256": "2b99e96e8eb2c3dc68ad9f7e0fc14843e0211b5fb2760042ed5ab3645796977d"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix1-rereview.md",
+   "bytes": 6906,
+   "sha256": "5680de2543c6ad0fbf4d724dc248ad17473b31dc88633dbdef3e22cf24736185"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix1.diff",
+   "bytes": 14539,
+   "sha256": "472efbb6115155eca76a4497edcbe8989e252e18279fa9a589451223fadb08f5"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix2-report.md",
+   "bytes": 1906,
+   "sha256": "c6bfa325a75598fbebb85997788f0dd7d02ef389fc301f825627cdb817c512fe"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix2-rereview-request.md",
+   "bytes": 2389,
+   "sha256": "0c6d47af8cf4fd96d8a8ee42081a35f892fcbcbc05a8b5b261c0a3e966eb787f"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix2-rereview.md",
+   "bytes": 5176,
+   "sha256": "8e7df57e32baaea3bc14c6819881c079b6019cb07740b50637aa40497819c0c1"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-fix2.diff",
+   "bytes": 7307,
+   "sha256": "9dacd4abae75ae9c70b43723635d27ef84cbed87584aa453344cea37ebe75883"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-report-yield.md",
+   "bytes": 27668,
+   "sha256": "a639b43553bab70a81f84c6564eb9dbdbf3e7ce439c864a757c4bf38c479f904"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-review-request.md",
+   "bytes": 6189,
+   "sha256": "69591aaa8441e3cdf71e7d7d5cc858a06621211147dfc806349d225cf2f6d043"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4-review.md",
+   "bytes": 11913,
+   "sha256": "ada3e8105f66ab947f35e2b540b1c39a25c6ef67c97d7479cddcc3f593e5f954"
+  },
+  {
+   "path": "C:\\Users\\darius.jones\\.omp\\agent\\sessions\\-Documents-PROJECTS-dwarf-harness\\2026-12-11T08-45-24-055Z_01a26447-4cd7-72fa-8c95-fb119e2dfad7\\local\\t151-s4.diff",
+   "bytes": 153320,
+   "sha256": "07866a5b77f97c5670dd74cf22e472b3d3621b5f784773e2de34cdf232b340db"
+  }
+ ],
+ "trees": []
+}
