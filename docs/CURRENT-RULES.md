@@ -1,6 +1,6 @@
 # Current rules
 
-This file is a digest of the rules in force in the decision log, entries D1–D202 and B1–B36. Agents read it instead of the log and open an entry only for its reasoning or history (D161). The log wins wherever the two differ. Update this file in the same commit as each new entry.
+This file is a digest of the rules in force in the decision log, entries D1–D203 and B1–B36. Agents read it instead of the log and open an entry only for its reasoning or history (D161). The log wins wherever the two differ. Update this file in the same commit as each new entry.
 
 ## How the build works
 - Build Core first; Undercurrent foundations use synthetic data and frozen consumed contracts, and pass their field gates before affecting agents. (D14, D19, D20)
@@ -70,6 +70,7 @@ This file is a digest of the rules in force in the decision log, entries D1–D2
 - C4's per-incident fresh-execution cap is the owner-set startup setting `validation_capacity.incident_executions` (initially 12), outside law-format v1 and the activation chain, with no default (absent: no reproduction); the initial canonical observation, each reproduction and each adjacent execution charge one cumulative incident reservation, kept across interruption and restart. The initial observation counts as execution 1 when its failure mints the incident; every later execution is charged when its attempt is queued, with consecutive indices from 2, and is never refunded. (D47, D114, D185, D189)
 - Release 1 runs Python checks only through the standard library's `unittest` (adapter `python-unittest/1`) on one owner-approved official CPython release from python.org, with nothing else fetched; the first repository uses that release whatever it declares, pytest suites wait for a later ticket, and the first workspace's exact check list, environment and capacity values wait for the owner. (D184, D194, D195)
 - The first workspace's mid-turn checks start at `max_runs_per_turn` 3, `total_ms` 900000 and `stop_grace_ms` 30000, with per-job `output_bytes` 16 MiB and `materialized_bytes` 1 GiB above the checkout, set with `startup set`; provisional until use gives data. Unset, the checks tool refuses `checks_disabled`. (D201)
+- On Windows the sandbox root starts with a windowless console; its console host runs inside the sandbox Job under the run's AppContainer token and is counted, so test expectations count it, and `validation`'s native-limit comparison is strict. The host's Git, Go and Python children start with their windows hidden. (D203)
 - Keep speculative output/artifacts/diagnostics/verdicts/hashes host-private until the exact predecessor is durably accepted; no early models, ordinary views, field or shared-cache disclosure. (B5)
 - Durable views use ledger cursors; ephemeral turn/delta text has atomic snapshot/high-water attach and gapless continuation, but cannot replay after Core exits. (D49)
 
