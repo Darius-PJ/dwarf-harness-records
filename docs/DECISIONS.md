@@ -3537,3 +3537,9 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Date:** 2026-12-18. **Decided by:** adopted. Native probe N2 showed that a sandboxed check's own console programs open visible windows, and that a windowless console for the sandbox root hides them while its console host runs inside the sandbox Job under the run's own AppContainer token, with every limit, refusal and closure as before but one more process counted. Of the ticket-156 ruling's three options, the owner took the recommended one: make the change.
 - **Decision:** the sandbox root is created with `CREATE_NO_WINDOW` instead of `DETACHED_PROCESS`, reversing ticket 45's no-console choice. Ticket 156's criteria 2 and 3 widen to allow test expectations that count the root's console host, cumulative and live, each named with its old and new value, and `validation`'s native-limit comparison becomes strict. Limits, refusals, outcomes, reasons and closure are unchanged.
 - **Amends:** B30 (the sandbox root's console).
+
+### D204. Release 1's exit test passed; real work may start
+
+- **Date:** 2026-12-26. **Decided by:** adopted. The owner ran Release 1's exit test on 2026-12-23. The project manager checked its record, reported every item passed and recommended declaring the pass, and the owner declared it.
+- **Decision:** Release 1 has passed. The testing-only rule of D52, as amended by D182, ends, and real work on the owner's repositories may start. Every other gate stands, among them containment (C10), governance and routing, per-kind and layer releases, contract freezes and the owner's spending limits. The pass doesn't make C4 Done.
+- **Amends:** nothing; meets the condition in D182 item 5. Supporting record: `.scratch/dwarf-harness/release-1-evidence/exit-test-evidence.md`.
