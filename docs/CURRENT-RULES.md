@@ -73,7 +73,7 @@ This file is a digest of the rules in force in the decision log, entries D1–D2
 - On Windows the sandbox root starts with a windowless console; its console host runs inside the sandbox Job under the run's AppContainer token and is counted, so test expectations count it, and `validation`'s native-limit comparison is strict. The host's Git, Go and Python children start with their windows hidden. (D203)
 - Keep speculative output/artifacts/diagnostics/verdicts/hashes host-private until the exact predecessor is durably accepted; no early models, ordinary views, field or shared-cache disclosure. (B5)
 - Durable views use ledger cursors; ephemeral turn/delta text has atomic snapshot/high-water attach and gapless continuation, but cannot replay after Core exits. (D49)
-- The terminal names agents and contexts instead of showing their IDs; IDs and record numbers stay recorded and one command away, and a log format stays for scripts. Refusals, held money, unknown outcomes, cut-off work and withheld content always show. Built by ticket 158; until then lines carry short IDs. (D205)
+- The terminal names agents and contexts instead of showing their IDs; IDs and record numbers stay recorded and one command away, and a log format stays for scripts. Refusals, held money, unknown outcomes, cut-off work and withheld content always show. (D205)
 
 ## Contracts
 - Contracts comprise standard-library Go packages, versioned golden samples and owning/dependent register entries. Drafts change freely; consumers build against frozen capabilities, never unspecified placeholder payloads. (D40, B2)
