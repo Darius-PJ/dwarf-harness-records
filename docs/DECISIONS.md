@@ -3572,3 +3572,10 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
   2. A right that reuses the name `read` or `change` for something other than a workspace needs a right token of its own in the record, or relies on a reader that judges the effect first.
   3. The eleven operations defined here keep their region kind; a later ticket adds new operations.
 - **Amends:** nothing; applies D125, D196 and D206.
+
+### D208. F3-166 is frozen: task list runs at schema 16
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A fresh advisor reviewed the format with this freeze and approved it.
+- **Frozen:** F3-166 as added at `c6cc7e5af469fb22746087bbc7a732376eac59a9`: `runtime.task_list_changed` version 1, `runtime.command_receipt` version 2, submission schema 16 with its six operations, the group layout and replay rules in the F3-166 section of `contract/ledger`'s package documentation, and the golden. Version 1 of `runtime.command_receipt` keeps every byte. A build without the family stops at an agent's first turning-on, before any agent work.
+- **Read with it:** F3-15's `loop.end` and `runtime.turn_result` version 1 gain the outcome `yielded`, with reason `task_boundary` or `money_limit`, only for an agent with an earlier F3-166 record; F3-16's stop reason gains the same two tokens. Both are new values of open tokens (D196). A turn that a list starts keeps the actor `owner` in its bind, because he turned the list on.
+- **Amends:** nothing; applies D125, D196 and D206.
