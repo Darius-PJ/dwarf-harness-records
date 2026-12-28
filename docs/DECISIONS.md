@@ -3589,3 +3589,20 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
   2. `all_public` covers neither `localhost` nor an address that is not public. What is public is the producer's test at the time of the read, not a fact of replay.
   3. Later additions under `web` carry no `workspace_id` and stand inside `web`; their operations are `web.read` or new ones.
 - **Amends:** nothing; applies D125, D196, D206 and D207.
+
+### D210. The right to finish assigned tasks joins F3-160
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A fresh advisor reviewed the addition with this freeze and approved it.
+- **Frozen:** in F3-160 as extended at `076b995f789c122ab069656fe860787ae4426fde`, the right `finish`: kind `assigned_task`, the one operation `task.complete`, with its golden. No member, type or receipt is added, and every earlier byte is unchanged; the right `tasks` keeps its six operations. A build without it stops at the first give or take of `finish`.
+- **Read with it:** the right lets an agent complete its own assigned task after submitting it. It passes no review guard, requests no review and reaches no other task. An assignee that a requester names as reviewer of its own task can approve it with this right, as with a grant from setup.
+- **Amends:** nothing; applies D125, D196, D206 and D207.
+
+### D211. F3-163 is frozen: rights to a given folder, and folder changes
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A fresh advisor reviewed the records with this freeze and approved them.
+- **Frozen:** F3-163 as added at `6664a7365213362a098583aba026d27a660c0d78`: to F3-160, the rights `folder_read` and `folder_change`, the region kind `folder` with the recorded folder object, and six `folder.*` operations; to F3-15, the readings of their starts and results; and the family of `runtime.folder_change_intended` and `runtime.folder_change_result`, submission schema 17, with its golden. Every earlier byte is unchanged. A build without them stops at the first folder give.
+- **Read with it:**
+  1. Another form of folder takes a new `platform` token; the `windows` rules neither widen nor narrow.
+  2. Later members of a change stand inside `arguments` under a new operation, or inside a file state under a new state. The six operations keep their actor, binding and shape. A member beside `arguments`, a fourth actor or a submission without an origin needs a new type version.
+  3. The check for a repeated command ID compares what the request fixed, not the observed file states. The size and text limits belong to the producer.
+- **Amends:** nothing; applies D125, D196, D206 and D207.
