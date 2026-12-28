@@ -3561,3 +3561,14 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Read as:** comparable access means reading pages, searching, running commands and using connected services. Item 4 removes no standing owner reservation: D52 approvals, breaking contract changes, toolchain changes, new dependencies, owner-decision documents, `.github` changes and anything that needs his keys, money, accounts or machine stay with him. A given folder is not a registered Git workspace and has no landing; Git projects keep their landing checks (D48, D73). How a grant names a folder is left to ticket 163's design. Until an Orchestrator exists, the owner assigns the task lists. Sandboxed landing checks were proposed and not answered. Until they exist, code an agent writes in a Git project runs under the owner's account at its landing, so a page can reach beyond the rights of the agent that read it. Ticket 161's warning and documentation say so, and the question goes back to the owner.
 - **Tickets:** 160 to 166 join Release 2 ahead of 54. The order is the project manager's.
 - **Amends:** D182 (Release 2's tickets) and D88 item 3 with the specification's implementation decision 11, whose bar on a command gateway now covers the common tools only. Applies D82.
+
+### D207. F3-160 is frozen: agent tool rights at schema 15
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A fresh advisor reviewed the format with this freeze and approved it.
+- **Frozen:** F3-160 as added at `14494e134483a7e1431071124717cab881208753`: version 2 of `runtime.grant_issued` and `runtime.grant_revoked`, version 1 of `runtime.tool_rights_receipt`, submission schema 15, the group layout, the replay rules and readings (a) to (d) in the F3-160 section of `contract/ledger`'s package documentation, and the golden. Every version 1 grant byte, codec and rule is unchanged. A build that reads grants at version 1 only stops at the first version 2 record, before any agent work.
+- **Read with it:** a consumer judges a group's effect before its receipt, and an unsupported effect makes the group unsupported. A grant that holds only `checks.run` may stand where F4-152 names its read grant; this is an addition, because no codec accepts different bytes and only a version 2 grant creates the case.
+- **How later tickets add to it (D196):**
+  1. New members stand only inside `grantee`, `region` or `submission`, under a new scope, kind or right; anything else needs a new type version.
+  2. A right that reuses the name `read` or `change` for something other than a workspace needs a right token of its own in the record, or relies on a reader that judges the effect first.
+  3. The eleven operations defined here keep their region kind; a later ticket adds new operations.
+- **Amends:** nothing; applies D125, D196 and D206.
