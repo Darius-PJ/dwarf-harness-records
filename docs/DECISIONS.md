@@ -3606,3 +3606,14 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
   2. Later members of a change stand inside `arguments` under a new operation, or inside a file state under a new state. The six operations keep their actor, binding and shape. A member beside `arguments`, a fourth actor or a submission without an origin needs a new type version.
   3. The check for a repeated command ID compares what the request fixed, not the observed file states. The size and text limits belong to the producer.
 - **Amends:** nothing; applies D125, D196, D206 and D207.
+
+### D212. F3-164 is frozen: rights to sandboxed commands, and their records
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A fresh advisor reviewed the records with this freeze and approved them.
+- **Frozen:** F3-164 as added at `c65529ce3eb59eb7af3af73ce2a24f1f89152d47`: to F3-160, the rights `commands` and `command_network` with the region kind `command`; to F3-15, the reading of a `command.run` start and result; to F3-163, the operation `folder.command_change`; and the family of `runtime.command_requested`, `runtime.command_returning` and `runtime.command_ended`, submission schema 18, with its two object bodies and its golden. Every earlier byte is unchanged. A build whose ledger contract lacks F3-164 stops at the first give of `commands`; one with the contract but without ticket 164's Core accepts the give and refuses the first command start.
+- **Read with it:**
+  1. A command is recorded before it runs and ends with exactly one end record; a restart never runs, returns or restores anything. The files it returned to a given folder keep their own F3-163 receipts; a project's share the end record.
+  2. Paths in the manifest and the results are relative to the project's or folder's top, as an F3-163 entry's is.
+  3. The limits a request records, the containment within the grant rule and the confirmation belong to the producer, and so does which outcome, closure, cleanup, reason, exit code and results go together. The 512 entries and 1 MiB of the manifest and the results are format.
+  4. A later variant takes a new operation token or type version. Under the three operations every member is closed, and `image` is a Windows path whatever the containment.
+- **Amends:** nothing; applies D125, D196, D206, D207 and D211.
