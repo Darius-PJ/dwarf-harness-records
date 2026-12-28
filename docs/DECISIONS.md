@@ -3579,3 +3579,13 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Frozen:** F3-166 as added at `c6cc7e5af469fb22746087bbc7a732376eac59a9`: `runtime.task_list_changed` version 1, `runtime.command_receipt` version 2, submission schema 16 with its six operations, the group layout and replay rules in the F3-166 section of `contract/ledger`'s package documentation, and the golden. Version 1 of `runtime.command_receipt` keeps every byte. A build without the family stops at an agent's first turning-on, before any agent work.
 - **Read with it:** F3-15's `loop.end` and `runtime.turn_result` version 1 gain the outcome `yielded`, with reason `task_boundary` or `money_limit`, only for an agent with an earlier F3-166 record; F3-16's stop reason gains the same two tokens. Both are new values of open tokens (D196). A turn that a list starts keeps the actor `owner` in its bind, because he turned the list on.
 - **Amends:** nothing; applies D125, D196 and D206.
+
+### D209. F3-161 is frozen: the web right for listed sites
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A fresh advisor reviewed the additions with this freeze and approved them.
+- **Frozen:** F3-161 as added at `d539a9b22db9f4392d2f76fe9d7fad284d3c4cdb`: to F3-160, the right and region kind `web`, the operation `web.read`, the site and all-public variants of the region and the submission with their canonical site rule, the open `access` token and the golden; to F3-15, the reading of a `web.read` start, which is passive, names its grant and carries no target and no effect command. No type, receipt or schema is added, and every earlier byte is unchanged. A build without them stops at the first web give.
+- **Read with it:**
+  1. The record's site rule is the widest a parser may accept; a parser may be stricter. Narrowing the record rule later is a breaking change.
+  2. `all_public` covers neither `localhost` nor an address that is not public. What is public is the producer's test at the time of the read, not a fact of replay.
+  3. Later additions under `web` carry no `workspace_id` and stand inside `web`; their operations are `web.read` or new ones.
+- **Amends:** nothing; applies D125, D196, D206 and D207.
