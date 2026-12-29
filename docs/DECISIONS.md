@@ -3674,3 +3674,10 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Date:** 2026-12-28. **Decided by:** owner.
 - **Decision:** while Fable is held, a stand-in advisor runs on GPT-6.3 Astra, the coders' model, at max effort. Stand-ins ran on GPT-6 Astra until now; their reviews of 2026-12-28 stand and are audited by Fable as planned.
 - **Amends:** D152 item 4 and D177, which name no model for a stand-in on Codex.
+
+### D221. F4-167 is frozen: where a check ran
+
+- **Date:** 2026-12-29. **Decided by:** assistant, under D125. A temporary GPT-6.3 Astra reviewer, standing in for the build advisor while Fable was held (D152 item 4, D220), reviewed the format with this freeze and approved it; Fable audits it after its reset (D160).
+- **Frozen:** F4-167 as added at `865dd7063d7217e65cc00757bd501b26bcbb88e6`: to F4-17, the optional `backend` of a check's request with its one value and the optional `execution` of an attempt's finish with `sandbox` and `host_build`, each `ran`, `not_run` or `unknown`; their places in the schema-10 submission and receipt; their joins and proof rules; and the golden (SHA-256 `896ef66cae1b5fc0d3cd134dfde4ddce97e9e214a3bab08bf95f69e58d8333a7`). Every earlier byte is unchanged, F4-152's nested finish included. A build whose ledger contract lacks F4-167 stops at the first new request's receipt.
+- **Read with it:** the pair stands together on every new request and finish and never on an earlier one. A claimed run needs a closure, and a pass needs exit code 1 and the sandbox root's own canary. `sandbox: ran` means that the verified test process was resumed in the sandbox; `unknown` is only for what a crash left unrecorded. A landing may rely on a new check only if it ran in the sandbox.
+- **Amends:** nothing; applies D125, D196 and D217.
