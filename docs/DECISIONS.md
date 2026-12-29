@@ -3662,3 +3662,15 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
 - **Decision:** `golang.org/x/net` v0.60.0 joins the main module for ticket 161. Only the tokenizer of `golang.org/x/net/html` is used, never its parser or `html/charset`, and only `internal/core/webread` and its own tests may import it; `tools/check` enforces that.
 - **D29 record:** *Function:* splits untrusted HTML into tokens, so that a page becomes plain text. *Licence:* BSD-3-Clause. *Transitive modules:* none new; the module was already in the graph through `golang.org/x/tools`, and v0.60.0 keeps `golang.org/x/sys` v0.48.0. *Size:* about 80 kB in the program. *Maintenance:* the Go project's own module, released about monthly. *Security history:* 18 advisories for `html`, all but one outside the tokenizer; govulncheck finds none called at this version. *Go floor:* read at the build and stated in the ticket's evidence. *Removal:* one file of `internal/core/webread` changes; pages of other text types don't use it.
 - **Amends:** D45's allowance for `golang.org/x/...` modules, narrowed for this one.
+
+### D219. Tickets 167 and 168 join Release 2 ahead of ticket 54
+
+- **Date:** 2026-12-28. **Decided by:** adopted. The project manager drafted tickets for D217's items 3 and 4, and the owner had approved both when they were proposed.
+- **Decision:** ticket 167, a landing's checks in the sandbox starting with Python, and ticket 168, `/timeline` in ordinary words, are tasks with no blockers and join Release 2 ahead of 54. No ticket waits for 167. The product doesn't enforce D217's order; the owner keeps it by giving no web access to an agent that edits a Git project until every landing check of that project runs in the sandbox. Resolving ticket 167 doesn't lift it for a project whose Go or other checks still run under his account. Tickets 46, 151, 152, 158, 161 and 164 get cross-link comments; no other ticket's blockers or criteria change.
+- **Amends:** D182 and D206 (Release 2's tickets); applies D217.
+
+### D220. Stand-in advisors run on GPT-6.3 Astra
+
+- **Date:** 2026-12-28. **Decided by:** owner.
+- **Decision:** while Fable is held, a stand-in advisor runs on GPT-6.3 Astra, the coders' model, at max effort. Stand-ins ran on GPT-6 Astra until now; their reviews of 2026-12-28 stand and are audited by Fable as planned.
+- **Amends:** D152 item 4 and D177, which name no model for a stand-in on Codex.
