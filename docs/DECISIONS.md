@@ -3617,3 +3617,48 @@ Step-specific open questions are listed in each roadmap; `ROADMAPS.md` indexes t
   3. The limits a request records, the containment within the grant rule and the confirmation belong to the producer, and so does which outcome, closure, cleanup, reason, exit code and results go together. The 512 entries and 1 MiB of the manifest and the results are format.
   4. A later variant takes a new operation token or type version. Under the three operations every member is closed, and `image` is a Windows path whatever the containment.
 - **Amends:** nothing; applies D125, D196, D206, D207 and D211.
+
+### D213. The paid route also sends Core's own web search
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D206, which gives agents web search and holds neither its building nor its use for the owner's approval.
+- **Decision:** Besides text requests, the paid route sends Core's own web-search request (ticket 162) on a route whose profile is a search profile: OpenAI Responses with the hosted search tool forced and limited to one tool call. An agent's own model requests stay text with local tools; every other hosted tool, modality and tier stays unavailable. The owner accepted the assumption behind its hold (D217), so its code is on `main`.
+- **Amends:** B10 and the specification's implementation decision 23.
+
+### D214. F3-162 is frozen: the right to search the web
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A temporary GPT-6 Astra reviewer, standing in for the build advisor while Fable was held (D152 item 4), reviewed the format with this freeze and approved it; Fable audits it after its reset (D160).
+- **Frozen:** F3-162 as added at `a4e9655e17a1915ce2f1073b0a8c35169f443034`: to F3-160, the right `search`, the region kind `search` with its `route_id`, and the operation `web.search`; the selector `search` in the schema-15 submission; and its golden. No record type, receipt or schema is new. Every earlier byte is unchanged. A build whose ledger contract lacks F3-162 stops at the first give of `search`, before any search can run.
+- **Read with it:** that the route exists, that an agent has one current search grant, and which grants a take without a selector removes belong to the producer. Submission schema 19, once held for this ticket, is free.
+- **Amends:** nothing; applies D125, D196, D206 and D207.
+
+### D215. F3-165 is frozen: online services and action rights
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. A temporary GPT-6 Astra reviewer, standing in for the build advisor while Fable was held (D152 item 4), reviewed the format with this freeze and approved it; Fable audits it after its reset (D160).
+- **Frozen:** F3-165 as added at `810fcad07db768eba690441c28c08293109c396a`: submission schema 19, the three version-1 record types for a connection's change, an action's request and an action's end, the canonical catalogue, the rights to read and to change at a service with their pinned actions, and the goldens. Every earlier byte is unchanged. A build whose ledger contract lacks F3-165 skips and keeps a connection's own records and stops at the first give of a service right, before any action.
+- **Read with it:** a request is recorded before an action can be sent, it is sent at most once, and it ends exactly once; an outcome that isn't known stays unknown and is never sent again. A right names exact action versions, so a changed action needs a new give.
+- **Amends:** nothing; applies D125, D196, D206 and D207.
+
+### D216. How F3-13, F3-15 and F3-16 read for a web search
+
+- **Date:** 2026-12-28. **Decided by:** assistant, under D125. The same temporary reviewer as in D214 approved these readings with ticket 162's third slice; Fable audits them after its reset (D160).
+- **Decision:** No byte, type or rule for text requests changes. F3-13: a paid admission on a route with a search profile is a search, promised by a live `web.search` start of the same turn, and needs a current search grant that names the route; a failed search is a tool failure, never evidence of a lost model service. F3-15: a `web.search` start is native, names the command of its admission, and its result names the first ending of that attempt. F3-16: the dispatch is guarded by the promising tool's pending entry.
+- **Amends:** nothing frozen; reads D148 and the entries of F3-15 and F3-16 for ticket 162's use.
+
+### D217. The owner's answers after tickets 160 to 166
+
+- **Date:** 2026-12-28. **Decided by:** owner for item 3's goal and item 5; adopted for items 1, 2 and 3's checks; modified for item 4 (the detail flag is his).
+- **Decision:**
+  1. Web search may run with a hold of $0.471768 for each search, on the stated assumption that the provider's model reads the results in at most two passes. A search that costs more is recorded at its true amount and stops new paid work on the affected limits until he acknowledges it. One real test search is authorized; another needs his word.
+  2. `golang.org/x/net` v0.60.0 may be added to read HTML pages (D218).
+  3. As many of the harness's operations as possible run in a sandbox. The checks that run when a change lands come first, starting with Python checks, and they are to be sandboxed before an agent that edits a Git project gets web access.
+  4. `/timeline` speaks in ordinary words. IDs and raw facts appear only when he adds a detail flag.
+  5. No ticket for an easier way to add tasks. Testing shows whether one is needed: he will hand most tasks to Orchestrators, who delegate to Scouts and Builders.
+- **Open:** network for sandboxed commands. He asked for an explanation first; until he decides, commands have no network.
+- **Amends:** D206, whose sandboxed landing checks were proposed and unanswered.
+
+### D218. `golang.org/x/net/html` for reading web pages
+
+- **Date:** 2026-12-28. **Decided by:** adopted; the owner allowed the module (D217 item 2).
+- **Decision:** `golang.org/x/net` v0.60.0 joins the main module for ticket 161. Only the tokenizer of `golang.org/x/net/html` is used, never its parser or `html/charset`, and only `internal/core/webread` and its own tests may import it; `tools/check` enforces that.
+- **D29 record:** *Function:* splits untrusted HTML into tokens, so that a page becomes plain text. *Licence:* BSD-3-Clause. *Transitive modules:* none new; the module was already in the graph through `golang.org/x/tools`, and v0.60.0 keeps `golang.org/x/sys` v0.48.0. *Size:* about 80 kB in the program. *Maintenance:* the Go project's own module, released about monthly. *Security history:* 18 advisories for `html`, all but one outside the tokenizer; govulncheck finds none called at this version. *Go floor:* read at the build and stated in the ticket's evidence. *Removal:* one file of `internal/core/webread` changes; pages of other text types don't use it.
+- **Amends:** D45's allowance for `golang.org/x/...` modules, narrowed for this one.
